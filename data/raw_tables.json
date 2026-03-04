@@ -1,0 +1,7939 @@
+[
+  {
+    "page": 11,
+    "data": [
+      [
+        "Information security professional services that focus on network \nadministration or network engineering or identification of harmful activities, \nthat help to counter the activities of cybercriminals such as hackers and \ndevelopers of malicious software."
+      ],
+      [
+        ""
+      ],
+      [
+        "Firms offering systems designed to support the verification of users \naccessing systems."
+      ],
+      [
+        ""
+      ],
+      [
+        "Firms that support employment in the sector that are not market-facing. \nThis can include cyber security recruitment firms, firms developing \nsecurity solutions for internal use only, firms securing systems internally, \nor those with teams dedicated to trust and safety of end-user data (e.g., \nsocial media firms)."
+      ]
+    ],
+    "accuracy": 100.00000000000001,
+    "source": "camelot_lattice"
+  },
+  {
+    "page": 15,
+    "data": [
+      [
+        "LETTERKENNY\nLetterkenny Institute of Technology\nSLIGO\nInstitute of Technology Sligo\nATHLONE\nTechnological University \nof the Shannon\nGALWAY\nGalway-Mayo Institute \nof Technology\nNUI Galway\nKILDARE\nMaynooth University\nLIMERICK\nUniversity of Limerick\nTechnological University \nof the Shannon\nKERRY\nMunster Technological University",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        ""
+      ]
+    ],
+    "accuracy": 99.574960705943,
+    "source": "camelot_lattice"
+  },
+  {
+    "page": 19,
+    "data": [
+      [
+        "Dedicated Cyber Security Services\nDiversified Services That Include \na Cyber Security Offering\nCountry of Origin\nDomestic Firms"
+      ],
+      [
+        "Foreign-Owned Firms"
+      ],
+      [
+        "Size"
+      ],
+      [
+        "Large"
+      ],
+      [
+        ""
+      ],
+      [
+        "Medium"
+      ],
+      [
+        ""
+      ]
+    ],
+    "accuracy": 100.00000000000001,
+    "source": "camelot_lattice"
+  },
+  {
+    "page": 20,
+    "data": [
+      [
+        "Securing Applications, Networks and Cloud Environments\nRisk, Compliance and Fraud\nThreat Intelligence, Monitoring, Detection and Analysis"
+      ],
+      [
+        "Operation Technology Security and Connected Devices"
+      ],
+      [
+        ""
+      ],
+      [
+        "Identification, Authentication and Access Control"
+      ],
+      [
+        ""
+      ],
+      [
+        "Other Firms"
+      ]
+    ],
+    "accuracy": 100.00000000000001,
+    "source": "camelot_lattice"
+  },
+  {
+    "page": 24,
+    "data": [
+      [
+        "",
+        "36.8%\n87%\n20.8%",
+        "",
+        "",
+        "",
+        "13%",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "accuracy": 100.0,
+    "source": "camelot_lattice"
+  },
+  {
+    "page": 27,
+    "data": [
+      [
+        "2022\n2023\n2024"
+      ],
+      [
+        "2025"
+      ],
+      [
+        ""
+      ],
+      [
+        "2026"
+      ],
+      [
+        ""
+      ],
+      [
+        "2027"
+      ],
+      [
+        ""
+      ],
+      [
+        "2028"
+      ],
+      [
+        "2029\n2030"
+      ]
+    ],
+    "accuracy": 100.00000000000001,
+    "source": "camelot_lattice"
+  },
+  {
+    "page": 29,
+    "data": [
+      [
+        "47%"
+      ],
+      [
+        ""
+      ],
+      [
+        "37%"
+      ],
+      [
+        ""
+      ],
+      [
+        "7%"
+      ]
+    ],
+    "accuracy": 100.0,
+    "source": "camelot_lattice"
+  },
+  {
+    "page": 1,
+    "data": [
+      [
+        "STATE OF THE CYBER SECURITY SECTOR IN IRELAND",
+        "1"
+      ],
+      [
+        "2 0 2 2   E D I T I O N",
+        ""
+      ],
+      [
+        "State of the Cyber Security",
+        ""
+      ],
+      [
+        "Sector in Ireland",
+        ""
+      ]
+    ],
+    "accuracy": 100.0,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 2,
+    "data": [
+      [
+        "Cyber Ireland Foreword",
+        "4",
+        "5.",
+        "Labour Market Overview                                                        44"
+      ],
+      [
+        "",
+        "",
+        "Introduction \n5.1",
+        "44"
+      ],
+      [
+        "Cyber Skills Foreword",
+        "5",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "5.2  Demand for Cyber Security Talent",
+        "45"
+      ],
+      [
+        "Executive Summary                                                              6",
+        "",
+        "Job Vacancies Analysis",
+        "45"
+      ],
+      [
+        "Key Findings",
+        "7",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "6. \nInvestment",
+        "48"
+      ],
+      [
+        "Recommendations",
+        "9",
+        "Introduction \n6.1",
+        "48"
+      ],
+      [
+        "",
+        "",
+        "6.2  Investment Metrics",
+        "49"
+      ],
+      [
+        "1. \nIntroduction",
+        "12",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "6.3   Investment Case Studies",
+        "49"
+      ],
+      [
+        "1.1   Research Objectives",
+        "14",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "6.4  Investment Support Landscape",
+        "51"
+      ],
+      [
+        "1.2  Team and Acknowledgements",
+        "14",
+        "",
+        ""
+      ],
+      [
+        "1.3  Scope",
+        "15",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "7.  Opportunities",
+        "52"
+      ],
+      [
+        "1.4  Methodology",
+        "16",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "Introduction \n7.1",
+        "52"
+      ],
+      [
+        "",
+        "",
+        "7.2  Growth Potential",
+        "53"
+      ],
+      [
+        "2.  Defining and Measuring",
+        "18",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "Industry Attitude to Growth",
+        "54"
+      ],
+      [
+        "Introduction \n2.1",
+        "19",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "Challenges to Growth",
+        "54"
+      ],
+      [
+        "2.2  Defining Cyber Security:",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "Developing a Talent Pipeline",
+        "55"
+      ],
+      [
+        "A Taxonomy Approach",
+        "20",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "7.3  Promotion of Ireland Within the Global"
+      ],
+      [
+        "",
+        "",
+        "Cyber Security Supply Chain",
+        "56"
+      ],
+      [
+        "3. \nProfile of Ireland’s Cyber Security Sector",
+        "22",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "Opportunity to Support Domestic Businesses",
+        "57"
+      ],
+      [
+        "Introduction \n3.1",
+        "22",
+        "Opportunity to Attract New Multinational Firms",
+        "57"
+      ],
+      [
+        "3.2  Number of Firms",
+        "23",
+        "7.4  Leveraging Increased Public Support",
+        "58"
+      ],
+      [
+        "Number of Registered Firms by Size",
+        "23",
+        "Supporting Growth Through Public Procurement",
+        "58"
+      ],
+      [
+        "Dedicated and Diversified Providers",
+        "23",
+        "Governments Role in Supporting Sector Growth",
+        "60"
+      ],
+      [
+        "Number of Firms by Headquartered Location",
+        "24",
+        "Attitudes to Collaboration",
+        "61"
+      ],
+      [
+        "3.3  Products and Services (Taxonomy)",
+        "26",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "8.  Key Findings and Recommendations",
+        "62"
+      ],
+      [
+        "3.4  Location of Cyber Security Firms",
+        "28",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "8.1  Key Findings",
+        "63"
+      ],
+      [
+        "4.  Economic Contribution",
+        "32",
+        "8.2  Strengths and Opportunities",
+        "64"
+      ],
+      [
+        "Introduction \n4.1",
+        "32",
+        "8.3  Challenges",
+        "65"
+      ],
+      [
+        "4.2  Estimated Cyber Security Revenue",
+        "33",
+        "8.4  Recommendations",
+        "66"
+      ],
+      [
+        "4.3  Estimated Cyber Security Employment",
+        "33",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "9. \nAppendices",
+        "68"
+      ],
+      [
+        "By Headquartered Location",
+        "34",
+        "",
+        ""
+      ],
+      [
+        "By Dedicated and Diversified Status",
+        "35",
+        "9.1  Methodology",
+        "69"
+      ],
+      [
+        "By Size",
+        "35",
+        "9.2  References",
+        "72"
+      ],
+      [
+        "4.4 Gross Value Added",
+        "36",
+        "",
+        ""
+      ],
+      [
+        "4.5  Sector Summary",
+        "36",
+        "",
+        ""
+      ],
+      [
+        "4.6  Benchmarking",
+        "37",
+        "",
+        ""
+      ]
+    ],
+    "accuracy": 98.42970947840595,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 3,
+    "data": [
+      [
+        "This inaugural “State of the Cyber Security Sector",
+        "The continued growth of Ireland’s cyber security",
+        "Ireland’s economy, driven by key national strategies",
+        "I look forward to working with industry,"
+      ],
+      [
+        "in Ireland 2022” Report, commissioned by Cyber",
+        "cluster is one of Ireland’s tech success stories.",
+        "i.e. Enterprise 2025 Renewed, Ireland Industry 4.0",
+        "government agencies and academic partners,"
+      ],
+      [
+        "Ireland and Cyber Skills, and funded by Enterprise",
+        "I would like to thank everyone working in cyber",
+        "Strategy and Project Ireland 2040, is increasingly",
+        "to further develop and support the sector going"
+      ],
+      [
+        "Ireland under the Regional Technology Cluster",
+        "security for their contribution, and we will continue",
+        "becoming more digital, presenting enormous",
+        "forward, across skills, training and research."
+      ],
+      [
+        "Fund, is the first complete study on Ireland’s",
+        "to do all we can to help make Ireland a safe and",
+        "opportunities for economic growth. However,",
+        ""
+      ],
+      [
+        "cyber security sector. It assesses its economic",
+        "secure place to live and work online.",
+        "cyber security is putting advancements associated",
+        ""
+      ],
+      [
+        "contribution to Ireland’s economy, benchmarks",
+        "",
+        "with digitalisation at risk and is seen as the Linchpin",
+        ""
+      ]
+    ],
+    "accuracy": 100.00000000000003,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 4,
+    "data": [
+      [
+        "KEY FINDINGS",
+        "There is a relatively even split between"
+      ],
+      [
+        "",
+        "the count of large firms and SMEs in the"
+      ],
+      [
+        "The following sections set out the key findings",
+        ""
+      ],
+      [
+        "",
+        "sector, and almost half of all cyber security"
+      ],
+      [
+        "from the economic analysis. Full definitions and",
+        ""
+      ],
+      [
+        "",
+        "firms operating in Ireland are indigenous."
+      ],
+      [
+        "methodology are set out within the report.",
+        ""
+      ],
+      [
+        "",
+        "The sector employs 7,351 cyber security"
+      ],
+      [
+        "NUMBER OF FIRMS AND EMPLOYMENT",
+        ""
+      ],
+      [
+        "",
+        "professionals in Ireland. Teams are"
+      ],
+      [
+        "",
+        "typically small, and nearly two-thirds of"
+      ],
+      [
+        "There are 489 firms offering cyber",
+        ""
+      ],
+      [
+        "",
+        "firms employ between one to nine cyber"
+      ],
+      [
+        "security products or services to the",
+        ""
+      ],
+      [
+        "",
+        "security professionals."
+      ],
+      [
+        "market or employing staff in internal",
+        ""
+      ],
+      [
+        "cyber security operations in Ireland.",
+        ""
+      ],
+      [
+        "",
+        "Foreign direct investment plays an"
+      ],
+      [
+        "",
+        "important role in Ireland’s cyber"
+      ],
+      [
+        "Approximately a third of cyber security",
+        ""
+      ],
+      [
+        "",
+        "security sector, supporting c.71% of all"
+      ],
+      [
+        "firms offer dedicated (or pure-play) cyber",
+        ""
+      ],
+      [
+        "",
+        "employment in the sector. Cyber security"
+      ],
+      [
+        "security services, whereas the remaining",
+        ""
+      ],
+      [
+        "",
+        "firms headquartered in the United States"
+      ],
+      [
+        "firms offer diversified services (i.e., cyber",
+        ""
+      ],
+      [
+        "",
+        "have a particularly strong presence in"
+      ],
+      [
+        "security is part of a wider company",
+        ""
+      ],
+      [
+        "",
+        "Ireland, making up 28% of firms and"
+      ],
+      [
+        "offering).",
+        ""
+      ],
+      [
+        "",
+        "supporting c.55% of all employment."
+      ]
+    ],
+    "accuracy": 94.31969737223781,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 5,
+    "data": [
+      [
+        "",
+        "Recommendations"
+      ],
+      [
+        "CYBER SECURITY RELATED REVENUE AND GVA ESTIMATES",
+        ""
+      ],
+      [
+        "",
+        "There are a range of recommendations that"
+      ],
+      [
+        "It is estimated that in the most recent financial  year (2021), annual cyber security-",
+        ""
+      ],
+      [
+        "",
+        "should be considered by government, industry"
+      ],
+      [
+        "related revenue in Ireland reached approximately €2.1bn.",
+        ""
+      ],
+      [
+        "",
+        "and academia to help promote sustainable growth"
+      ],
+      [
+        "",
+        "within the sector."
+      ],
+      [
+        "It is also estimated that Ireland’s cyber security sector generated approximately",
+        ""
+      ],
+      [
+        "€1.1bn in GVA1  in 2021.  GVA per employee within the cyber security sector",
+        ""
+      ],
+      [
+        "",
+        "These include:"
+      ],
+      [
+        "is strong in Ireland (€150k) signalling a productive workforce. This compares",
+        ""
+      ],
+      [
+        "favourably to the UK estimate of c. £100k (c. €120k).",
+        ""
+      ],
+      [
+        "This analysis suggests that the cyber security sector is growing (with respect to",
+        ""
+      ],
+      [
+        "the workforce) in Ireland by a similar magnitude to international growth (at a rate",
+        ""
+      ],
+      [
+        "",
+        ""
+      ],
+      [
+        "",
+        "Developing a talent pipeline\n01"
+      ],
+      [
+        "of 10%+ per annum). This suggests that based on the current baseline estimates,",
+        ""
+      ],
+      [
+        "Ireland’s cyber security ecosystem could support up to €2.5bn in annual GVA and",
+        ""
+      ],
+      [
+        "the employment of over 17,000 cyber security professionals in the sector by 2030.",
+        ""
+      ],
+      [
+        "",
+        "02"
+      ]
+    ],
+    "accuracy": 99.99999999999997,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 5,
+    "data": [
+      [
+        "PRIMARY LOCATIONS",
+        "PRODUCTS AND SERVICES"
+      ],
+      [
+        "–   There are 734 offices identified for the 489 cyber",
+        "–   Main products and services offered by firms"
+      ],
+      [
+        "security firms nationwide. There are four",
+        "include managed security service provision"
+      ],
+      [
+        "particularly notable locations for cyber security",
+        "and advisory services (offered by 36% of all"
+      ],
+      [
+        "activity in Ireland (Dublin, Cork, Galway, and",
+        "firms), securing applications, networks, and"
+      ],
+      [
+        "Limerick). These are collectively home to 73%",
+        "cloud environments services (31%), and risk,"
+      ],
+      [
+        "of all cyber security offices, but cyber security",
+        "compliance, and fraud services (28%)."
+      ],
+      [
+        "activity can be seen across the country.",
+        ""
+      ],
+      [
+        "",
+        "–   Other products and services include threat"
+      ],
+      [
+        "–   While Dublin is home to more offices overall,",
+        "intelligence, monitoring, detection and analysis"
+      ],
+      [
+        "both Cork and Galway have more firms per",
+        "(26%), operational technology security and"
+      ],
+      [
+        "capita and host a range of assets that support",
+        "connected devices (13%), and identification,"
+      ],
+      [
+        "the development of a thriving cyber security",
+        "authentication, and access control (11%)."
+      ],
+      [
+        "ecosystem.",
+        ""
+      ]
+    ],
+    "accuracy": 100.0,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 6,
+    "data": [
+      [
+        "",
+        "DEVELOPING A TALENT PIPELINE:",
+        "05",
+        "Many cyber security SME firms reported that they are experiencing a competitive labour"
+      ],
+      [
+        "",
+        "",
+        "",
+        "market, in particular, competing with salaries offered by larger firms. The government could"
+      ],
+      [
+        "",
+        "",
+        "",
+        "consider supporting the development of the domestic ecosystem through the use of"
+      ],
+      [
+        "",
+        "There should be an increased emphasis on developing a pipeline of suitable talent to",
+        "",
+        ""
+      ],
+      [
+        "01",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "grants and initiatives to support employment growth within start-ups and scale-ups."
+      ],
+      [
+        "",
+        "support sustainable growth within the sector. This could involve engagement with industry",
+        "",
+        ""
+      ],
+      [
+        "",
+        "to ensure existing courses offer a curriculum that prepares students for a career within",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "The success of cyber security services hinges upon their application across different"
+      ],
+      [
+        "",
+        "the sector, teaching them the skills necessary to engage at an entry-level. There is also",
+        "06",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "global regions. The composition of Ireland’s sector suggests that foreign-owned firms"
+      ],
+      [
+        "",
+        "potential to promote cyber security to students in wider STEM or IT courses by encouraging",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "have been particularly successful in developing cyber security teams in Ireland. Ireland’s"
+      ],
+      [
+        "",
+        "universities to offer relevant cyber security modules to more general learning.",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "expertise and attractiveness as a location for setting up cyber security teams could be"
+      ],
+      [
+        "",
+        "",
+        "",
+        "used to encourage further investment from external firms seeking to further develop"
+      ],
+      [
+        "",
+        "Further initiatives such as reskilling and retraining could also promote entry into the",
+        "",
+        ""
+      ],
+      [
+        "02",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "their cyber security capability and capacity."
+      ],
+      [
+        "",
+        "cyber security sector. There is a good baseline of technical talent in Ireland also, with current",
+        "",
+        ""
+      ],
+      [
+        "",
+        "estimates suggesting that there are c.80k professionals engaged in technological sectors",
+        "",
+        ""
+      ],
+      [
+        "",
+        "in Ireland2.  There is potential to support firms by developing transition courses or training",
+        "",
+        ""
+      ],
+      [
+        "",
+        "schemes to support entry from other industries to address skill shortages.",
+        "",
+        ""
+      ]
+    ],
+    "accuracy": 99.99999999999994,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 6,
+    "data": [
+      [
+        "",
+        "",
+        "",
+        "PROMOTING CLUSTERS AND COLLABORATION:"
+      ],
+      [
+        "",
+        "",
+        "07",
+        "Sector composition indicates that domestic firms in Ireland typically have smaller teams."
+      ],
+      [
+        "",
+        "GOVERNMENT’S ROLE IN SUPPORTING THE SECTOR THROUGH",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "Therefore they are likely to benefit from increased support focused on scaling up their"
+      ],
+      [
+        "",
+        "AWARENESS, PROCUREMENT, AND BUSINESS SUPPORT:",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "offering. While there are a range of services available in Ireland, direct engagement with"
+      ],
+      [
+        "",
+        "",
+        "",
+        "SME firms may increase awareness of services and uptake. There is also wider potential"
+      ],
+      [
+        "03",
+        "Public sector commitment to supporting cyber security services has increased, which",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "to develop support informed by Enterprise Ireland’s European Cybersecurity Market"
+      ],
+      [
+        "",
+        "could help Ireland improve national resilience. The recent attack on the HSE should",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "opportunity mapping exercise3  which focuses on promoting engagement in European"
+      ],
+      [
+        "",
+        "demonstrate the importance of investment in cyber security, and the requirement for",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "markets."
+      ],
+      [
+        "",
+        "increased integration of cyber security practices across all aspects of society. Ireland can",
+        "",
+        ""
+      ],
+      [
+        "",
+        "also learn from international models undertaken in countries such as the UK, Estonia, USA",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "Firms also report difficulty engaging with larger firms. Building on the above point,"
+      ],
+      [
+        "",
+        "",
+        "08",
+        ""
+      ],
+      [
+        "",
+        "and Israel.",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "smaller firms could also be paired with larger firms to drive collaboration and increase"
+      ],
+      [
+        "",
+        "",
+        "",
+        "market offering. There is potential to leverage existing connections with organisations"
+      ],
+      [
+        "04",
+        "Public procurement is a powerful mechanism for increasing spend on cyber security and",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "such as the IDA, InterTrade Ireland, and Cyber Ireland to promote business networking"
+      ],
+      [
+        "",
+        "promoting resilience across the Irish economy. Within the business survey, conducted",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "and collaboration between domestic SMEs and larger firms."
+      ],
+      [
+        "",
+        "for this research, many firms report that specifications for tenders can be restrictive and",
+        "",
+        ""
+      ]
+    ],
+    "accuracy": 99.99999999999997,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 7,
+    "data": [
+      [
+        "Cyber Ireland, the national cyber security cluster",
+        "does not break down sectors to identify cyber"
+      ],
+      [
+        "organisation, was founded in 2019 to bring",
+        "security companies. Additionally, there are many"
+      ],
+      [
+        "together industry, academia, and government",
+        "cyber security teams and employees across"
+      ],
+      [
+        "to represent the needs of the cyber security",
+        "different industry sectors that also contribute to"
+      ],
+      [
+        "ecosystem in Ireland and support its growth.",
+        "the cyber security cluster."
+      ],
+      [
+        "The cluster is hosted at Munster Technological",
+        ""
+      ],
+      [
+        "",
+        "A baseline is required to understand the size,"
+      ],
+      [
+        "University and is supported by government",
+        ""
+      ],
+      [
+        "",
+        "make-up and economic impact of the cyber"
+      ],
+      [
+        "through Enterprise Ireland, IDA Ireland and",
+        ""
+      ],
+      [
+        "",
+        "security sector in Ireland. This is strategic as other"
+      ],
+      [
+        "the National Cyber Security Centre. Cyber",
+        ""
+      ],
+      [
+        "",
+        "countries have conducted regular reports of their"
+      ],
+      [
+        "Ireland’s activities support collaboration, skills",
+        ""
+      ],
+      [
+        "",
+        "cyber security sectors, setting ambitious targets"
+      ],
+      [
+        "development, Research, Development &",
+        ""
+      ],
+      [
+        "",
+        "for their growth. Examples include the UK Cyber"
+      ],
+      [
+        "Innovation, and new business development in",
+        ""
+      ],
+      [
+        "",
+        "Security Sectoral Analysis 2021 and Northern"
+      ],
+      [
+        "the cyber security sector. Cyber Ireland is the",
+        ""
+      ],
+      [
+        "",
+        "Ireland Cyber Security Sector Snapshot 2021."
+      ],
+      [
+        "industry partner to the HEA funded initiative",
+        ""
+      ]
+    ],
+    "accuracy": 100.00000000000004,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 8,
+    "data": [
+      [
+        "1.1  RESEARCH OBJECTIVES",
+        "1.3 SCOPE",
+        ""
+      ],
+      [
+        "",
+        "This research seeks to identify firms that are active",
+        "This ensures that the full extent of employment and"
+      ],
+      [
+        "",
+        "in Ireland and offering cyber security products",
+        "expertise within the cyber security sector in Ireland"
+      ],
+      [
+        "Cyber Ireland has commissioned Perspective Economics to conduct an economic analysis",
+        "",
+        ""
+      ],
+      [
+        "",
+        "or services to either domestic or international",
+        "can be fully mapped."
+      ],
+      [
+        "of Ireland’s cyber security sector. The objectives of this study are:",
+        "",
+        ""
+      ],
+      [
+        "",
+        "markets. Further, in recognition of the importance",
+        ""
+      ],
+      [
+        "",
+        "",
+        "The project’s scope is presented below, and a full"
+      ],
+      [
+        "",
+        "of cyber security across all sectors, the research",
+        ""
+      ],
+      [
+        "",
+        "",
+        "taxonomy of products and services in scope is"
+      ],
+      [
+        "01\nTo understand the current size and make-up of the cyber security sector in Ireland and to",
+        "scope has also included firms that provide cyber",
+        ""
+      ],
+      [
+        "",
+        "",
+        "outlined in Section 2 of this report."
+      ],
+      [
+        "track its future development.",
+        "security as a secondary, or diversified service, or",
+        ""
+      ],
+      [
+        "",
+        "those that are actively employing cyber security",
+        ""
+      ],
+      [
+        "02\nTo assess the economic contribution of the cyber security sector in Ireland and its",
+        "",
+        ""
+      ],
+      [
+        "",
+        "staff to support internal cyber security operations",
+        ""
+      ],
+      [
+        "importance to the economy.",
+        "",
+        ""
+      ],
+      [
+        "",
+        "or for product development purposes.",
+        ""
+      ],
+      [
+        "03\nTo assess the international cyber security market opportunities for Irish start-ups and",
+        "",
+        ""
+      ],
+      [
+        "SMEs, alongside foreign direct investment opportunities for Ireland.",
+        "",
+        ""
+      ],
+      [
+        "04\nProduce recommendations to support the development and economic growth of",
+        "",
+        ""
+      ],
+      [
+        "",
+        "RESEARCH SCOPE",
+        ""
+      ],
+      [
+        "Ireland’s cyber security sector, from evidence-based assessments.",
+        "",
+        ""
+      ]
+    ],
+    "accuracy": 100.00000000000001,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 8,
+    "data": [
+      [
+        "04\nProduce recommendations to support the development and economic growth of",
+        ""
+      ],
+      [
+        "",
+        "RESEARCH SCOPE"
+      ],
+      [
+        "Ireland’s cyber security sector, from evidence-based assessments.",
+        ""
+      ],
+      [
+        "",
+        "Have a clear presence in Ireland (registered or active office location)"
+      ],
+      [
+        "As part of this research, almost five hundred (489) \nThis is the first study that seeks to map Ireland’s",
+        ""
+      ],
+      [
+        "",
+        "Demonstrate an active provision of commercial activity related to cyber security (e.g."
+      ],
+      [
+        "firms offering cyber security products or services, \ncyber security sector in detail. The methodology is",
+        ""
+      ],
+      [
+        "",
+        "through the presence of a website / social media / office)"
+      ],
+      [
+        "or firms that have built internal cyber security \naligned to similar studies conducted in the United",
+        ""
+      ],
+      [
+        "teams in Ireland have been identified. The report \nKingdom4, and Northern Ireland5. We, therefore,",
+        ""
+      ],
+      [
+        "",
+        "Provide cyber security products or services to the market (i.e. sell or enable the selling of"
+      ],
+      [
+        "explores the products and services offered by \nwelcome feedback and comments on this research,",
+        "these solutions to other customers)"
+      ],
+      [
+        "these firms, as well as their location, cyber security \nas Cyber Ireland seeks to track the growth and",
+        ""
+      ],
+      [
+        "related revenue, employment and Gross Value \nperformance of the sector in the years ahead.",
+        "Have identifiable revenue or employment within Ireland"
+      ],
+      [
+        "Added generated by the sector in Ireland.",
+        ""
+      ],
+      [
+        "",
+        "Provide recruitment support specifically for the sector; or"
+      ],
+      [
+        "1.2  TEAM AND ACKNOWLEDGEMENTS",
+        "Employ skilled cyber security professionals to work on internal products or services."
+      ],
+      [
+        "The project team included Sam Donaldson \nFurther, we would like to thank the businesses",
+        ""
+      ],
+      [
+        "",
+        "This analysis differentiates firms by two key classifications (dedicated and diversified), as"
+      ],
+      [
+        "(Study Lead) and Conor Tinnelly (Analyst) from \nthat contributed to the online sector survey. The",
+        ""
+      ],
+      [
+        "",
+        "defined below:"
+      ],
+      [
+        "Perspective Economics. We would particularly \nresponse leading up to the publication of this study",
+        ""
+      ],
+      [
+        "like to acknowledge and thank Dr Eoin Byrne, \nis indicative of the ambition and collaboration",
+        ""
+      ],
+      [
+        "",
+        "Dedicated (or pure-play):  This refers to where all, or most (75%+), of a firm’s revenue can be"
+      ],
+      [
+        "Cyber Ireland and Professor Donna O’Shea, Chair \nwithin the cyber security sector in Ireland.",
+        ""
+      ],
+      [
+        "",
+        "attributable to cyber security provision. These firms offer products or services specific to"
+      ],
+      [
+        "of Cyber Security at MTU for their contribution",
+        ""
+      ],
+      [
+        "",
+        "the cyber security sector."
+      ],
+      [
+        "and insights, in addition to the engagement from",
+        ""
+      ],
+      [
+        "industry and government partners throughout",
+        ""
+      ],
+      [
+        "",
+        "Diversified: This refers to firms that offer cyber security services as part of a wider business"
+      ],
+      [
+        "the study period.",
+        ""
+      ],
+      [
+        "",
+        "structure e.g., finance, insurance, telecoms, or defence - or that have internal cyber"
+      ],
+      [
+        "",
+        "security operations or product development teams."
+      ],
+      [
+        "4  Department for Digital, Culture, Media and Sport (2021). ‘UK Cyber Security Sectoral Analysis 2021’. Available at: https://assets.publishing.",
+        ""
+      ]
+    ],
+    "accuracy": 99.99999999999987,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 9,
+    "data": [
+      [
+        "",
+        "STAGE",
+        "DESCRIPTION"
+      ],
+      [
+        "Please note that the analysis focuses upon private registered businesses only and does not include",
+        "",
+        ""
+      ],
+      [
+        "public, academic, or charity organisations that offer cyber security products or services in Ireland.",
+        "",
+        ""
+      ],
+      [
+        "When exploring sector revenues, employment and Gross Value Added (GVA), we provide an",
+        "Market Analysis",
+        "Following the shortlisting of relevant firms providing cyber security"
+      ],
+      [
+        "estimate linked to the provision of cyber security products and services only.",
+        "",
+        "products or services, the team extracted relevant company trading"
+      ],
+      [
+        "",
+        "",
+        "information, such as the registered address, company number, and"
+      ],
+      [
+        "Section 2 sets out the type of companies in scope in further detail, alongside the cyber security",
+        "",
+        "revenue and employment (where available)."
+      ],
+      [
+        "products and services that are typically offered.",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "The 489 cyber security providers identified in Ireland were matched to"
+      ],
+      [
+        "",
+        "",
+        "company information using Bureau van Dijk FAME (for financial metrics)"
+      ],
+      [
+        "",
+        "",
+        "and Companies Registration Office (CRO) statistics, and through direct"
+      ],
+      [
+        "",
+        "",
+        "consultation with industry stakeholders."
+      ],
+      [
+        "1.4 METHODOLOGY",
+        "",
+        ""
+      ]
+    ],
+    "accuracy": 100.00000000000001,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 9,
+    "data": [
+      [
+        "of this report.",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "Business Survey",
+        "An online business survey was also sent to these firms (where contact"
+      ],
+      [
+        "",
+        "",
+        "",
+        "details were available) via Cyber Ireland and partners with the permission"
+      ],
+      [
+        "",
+        "",
+        "",
+        "of included firms in August 2021."
+      ],
+      [
+        "STAGE",
+        "DESCRIPTION",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "The business survey asked about the trading nature of identified firms"
+      ],
+      [
+        "Desk Research",
+        "The research team conducted a rapid assessment of literature relating to",
+        "",
+        "(e.g., finance, cyber employment, and views on the perceived strengths,"
+      ],
+      [
+        "",
+        "Ireland’s cyber security sector.",
+        "",
+        "barriers, and opportunities within the sector)."
+      ],
+      [
+        "",
+        "This was used to inform our definition of the sector, and to assist in the",
+        "",
+        ""
+      ],
+      [
+        "",
+        "identification of relevant cyber security businesses in Ireland.",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "Given the nature of company accounts of registered firms, where revenue data is unavailable or is an"
+      ],
+      [
+        "Definition and",
+        "The research team, in collaboration with Cyber Ireland, developed a",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "outlier, estimates have been used.",
+        ""
+      ],
+      [
+        "Market Scoping",
+        "sector taxonomy that maps known products and services offered within",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Ireland’s cyber security sector. This taxonomy was also informed by",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "These estimates have been developed with bottom-up modelling and included engagement with"
+      ],
+      [
+        "",
+        "previous international studies and aligns with the NI Cyber Security",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "industry. These are also benchmarked against other sectors and international comparisons."
+      ],
+      [
+        "",
+        "Snapshot to allow for all-island mapping in the future.",
+        "",
+        ""
+      ],
+      [
+        "",
+        "It should be noted that the cyber security sector does not have a formal",
+        "",
+        ""
+      ],
+      [
+        "",
+        "NACE Code (this is the European classification system that groups",
+        "",
+        ""
+      ],
+      [
+        "",
+        "organisations according to their business activities), and therefore",
+        "",
+        ""
+      ],
+      [
+        "",
+        "keyword analysis has been used to identify firms.",
+        "",
+        ""
+      ],
+      [
+        "",
+        "T\nhe team subsequently used a range of market intelligence, web analytics",
+        "",
+        ""
+      ],
+      [
+        "",
+        "(using over six hundred keywords), and business sources to map hundreds",
+        "",
+        ""
+      ],
+      [
+        "",
+        "of potentially relevant businesses.",
+        "",
+        ""
+      ],
+      [
+        "",
+        "E\nach business was subject to scoring and manual review, before being",
+        "",
+        ""
+      ],
+      [
+        "",
+        "shortlisted as a relevant cyber security firm (where it had identifiable",
+        "",
+        ""
+      ],
+      [
+        "",
+        "revenue or employment linked to cyber security activity).",
+        "",
+        ""
+      ]
+    ],
+    "accuracy": 97.23783488838315,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 10,
+    "data": [
+      [
+        "",
+        ""
+      ],
+      [
+        "Defining and Measuring",
+        "To identify and determine the inclusion of firms, the research team explored:"
+      ],
+      [
+        "",
+        ""
+      ],
+      [
+        "the Cyber Security Sector",
+        "The response utilised by firms to address security issues online, e.g., end-to-end"
+      ],
+      [
+        "",
+        "encryption, threat intelligence, and identity authentication;"
+      ],
+      [
+        "",
+        "The type and extent of risk involved, e.g., risks to a single business, or risk to national"
+      ],
+      [
+        "",
+        "infrastructure;"
+      ],
+      [
+        "2.1",
+        ""
+      ],
+      [
+        "",
+        "The type of security risks addressed by solutions within the sector such as e.g., network"
+      ],
+      [
+        "INTRODUCTION",
+        ""
+      ],
+      [
+        "",
+        "vulnerability, security of connected devices; and"
+      ],
+      [
+        "",
+        "The technology and approaches used to address security risks, such as machine learning"
+      ],
+      [
+        "Cyber security is an inherently broad domain and",
+        ""
+      ],
+      [
+        "",
+        "and AI capabilities to detect threats."
+      ],
+      [
+        "contains a wide range of products and services",
+        ""
+      ],
+      [
+        "to help organisations and individuals to secure",
+        ""
+      ],
+      [
+        "systems and data.",
+        ""
+      ],
+      [
+        "This section sets out a working definition used",
+        ""
+      ],
+      [
+        "to identify businesses in Ireland offering such",
+        ""
+      ],
+      [
+        "solutions. As this is the first study conducted within",
+        ""
+      ],
+      [
+        "",
+        "DEFINITION OF CYBER SECURITY:"
+      ],
+      [
+        "Ireland, we use a broad definition to help capture",
+        ""
+      ],
+      [
+        "as much of the economic activity relating to cyber",
+        ""
+      ],
+      [
+        "",
+        "We utilise the definition of cyber security as set out within the National Cyber Security"
+      ],
+      [
+        "security as possible.",
+        ""
+      ],
+      [
+        "",
+        "Strategy (2019) as:"
+      ]
+    ],
+    "accuracy": 99.99999999999994,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 11,
+    "data": [
+      [
+        "2.2 DEFINING CYBER SECURITY: A TAXONOMY APPROACH",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "CATEGORY",
+        "DEFINITION"
+      ],
+      [
+        "The taxonomy developed for this study has been",
+        "We use this taxonomy for two key reasons, as it:",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "Securing",
+        "Firms that develop or implement products or solutions with respect"
+      ],
+      [
+        "designed using a top-down approach, to reflect",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "applications,",
+        "to application security, networks, or cloud infrastructure. This might"
+      ],
+      [
+        "",
+        "• \nProvides a high-level overview of the products",
+        "",
+        ""
+      ],
+      [
+        "the core offering of services in Ireland. It has been",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "networks, and cloud",
+        "include identifying and patching potential software or network exploits,"
+      ],
+      [
+        "",
+        "and services offered by businesses within",
+        "",
+        ""
+      ],
+      [
+        "used previously to map the cyber security sector in",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "environments",
+        "or applying secure parameters to network or cloud environments e.g.,"
+      ],
+      [
+        "",
+        "the Irish cyber security sector, that is easy to",
+        "",
+        ""
+      ],
+      [
+        "Northern Ireland and has been refined for this study.",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "ensuring infrastructure is encrypted, ensures DLP, and has appropriate"
+      ],
+      [
+        "",
+        "understand; and",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "authentication or controls in place."
+      ],
+      [
+        "Six key areas of products and services offered within",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "• \nEnables comparability with other studies",
+        "",
+        ""
+      ],
+      [
+        "Ireland’s cyber security ecosystem have been",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "e.g. the NI Cyber Snapshot, allowing for an",
+        "",
+        ""
+      ],
+      [
+        "identified, in addition to an ‘other’ classification to",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "all-island, or international, comparison of the",
+        "",
+        ""
+      ],
+      [
+        "include internal cyber security operations, product",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "Operational",
+        "This refers to the manufacture and distribution of programmable"
+      ],
+      [
+        "",
+        "products and services typically offered.",
+        "",
+        ""
+      ],
+      [
+        "development, R&D, or recruitment.",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "technology, security,",
+        "systems or devices that interact with the physical environment"
+      ]
+    ],
+    "accuracy": 99.22027787253802,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 11,
+    "data": [
+      [
+        "",
+        "",
+        "Threat intelligence,",
+        "Information security professional services that focus on network"
+      ],
+      [
+        "TABLE 2.1 CYBER SECTOR TAXONOMY DEFINITIONS",
+        "",
+        "monitoring,",
+        "administration or network engineering or identification of harmful activities,"
+      ],
+      [
+        "",
+        "",
+        "detection, and",
+        "that help to counter the activities of cybercriminals such as hackers and"
+      ],
+      [
+        "",
+        "",
+        "analysis",
+        "developers of malicious software."
+      ],
+      [
+        "CATEGORY",
+        "DEFINITION",
+        "",
+        ""
+      ],
+      [
+        "Managed security",
+        "Firms that typically sell cyber security services to an external party and are",
+        "Identification,",
+        "Firms offering systems designed to support the verification of users"
+      ],
+      [
+        "service provision",
+        "primarily focused on outsourced cyber security.",
+        "authentication, and",
+        "accessing systems."
+      ],
+      [
+        "(MSSP) and advisory",
+        "",
+        "access control",
+        ""
+      ],
+      [
+        "services",
+        "For example, where a business procures an MSSP to undertake cyber",
+        "",
+        ""
+      ],
+      [
+        "",
+        "security monitoring, network security, patching and remote device",
+        "",
+        ""
+      ],
+      [
+        "",
+        "management, penetration testing, and broader security and IT advice.",
+        "",
+        ""
+      ]
+    ],
+    "accuracy": 97.67341520915784,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 11,
+    "data": [
+      [
+        "",
+        "management, penetration testing, and broader security and IT advice.",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "Other firms",
+        "Firms that support employment in the sector that are not market-facing."
+      ],
+      [
+        "",
+        "",
+        "",
+        "This can include cyber security recruitment firms, firms developing"
+      ],
+      [
+        "",
+        "",
+        "",
+        "security solutions for internal use only, firms securing systems internally,"
+      ],
+      [
+        "Risk, compliance,",
+        "Firms where the focus of cyber security techniques is upon",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "or those with teams dedicated to trust and safety of end-user data (e.g.,"
+      ],
+      [
+        "and fraud",
+        "identifying risk (such as harmful actors or anomalies), ensuring",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "social media firms)."
+      ],
+      [
+        "",
+        "compliance with cyber security standards (e.g., ISO27001 and GDPR)",
+        "",
+        ""
+      ],
+      [
+        "",
+        "concerning data management, and identifying and mitigating fraud",
+        "",
+        ""
+      ],
+      [
+        "",
+        "within transactions. There is a strong overlap between this field with",
+        "",
+        ""
+      ],
+      [
+        "",
+        "FinTech and payment processing.",
+        "",
+        ""
+      ]
+    ],
+    "accuracy": 100.00000000000001,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 12,
+    "data": [
+      [
+        "",
+        "3.2 NUMBER OF FIRMS",
+        "DEDICATED & DIVERSIFIED PROVIDERS OF"
+      ],
+      [
+        "",
+        "",
+        ""
+      ],
+      [
+        "03",
+        "For the 489 firms engaged in cyber security in",
+        "CYBER SECURITY PRODUCTS & SERVICES"
+      ],
+      [
+        "",
+        "Ireland, Figure 3.1 sets out the breakdown by size",
+        "Within this research, firms were categorised by"
+      ],
+      [
+        "Profile of Ireland’s",
+        "(using EU SME definitions6).",
+        ""
+      ],
+      [
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "whether they are:"
+      ],
+      [
+        "",
+        "",
+        ""
+      ],
+      [
+        "Cyber Security Sector",
+        "FIGURE 3.1 NUMBER OF FIRMS BY SIZE",
+        "DEDICATED (PURE-PLAY)"
+      ],
+      [
+        "",
+        "",
+        "This refers to where all, or most (75%+), of a firm’s"
+      ],
+      [
+        "",
+        "",
+        "revenue can be attributable to cyber security"
+      ],
+      [
+        "",
+        "",
+        "provision). These firms offer products or services"
+      ],
+      [
+        "",
+        "LARGE\n44 %",
+        ""
+      ],
+      [
+        "",
+        "",
+        "specific to the cyber security sector."
+      ],
+      [
+        "3.1",
+        "",
+        ""
+      ],
+      [
+        "",
+        "12%",
+        ""
+      ],
+      [
+        "INTRODUCTION",
+        "MEDIUM",
+        "DIVERSIFIED"
+      ],
+      [
+        "",
+        "",
+        "This refers to firms that offer cyber security services"
+      ],
+      [
+        "This section outlines key features of the 489",
+        "16%",
+        ""
+      ],
+      [
+        "",
+        "SMALL",
+        ""
+      ],
+      [
+        "",
+        "",
+        "as part of a wider business structure e.g., finance,"
+      ],
+      [
+        "identified firms that are engaged in the provision",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "insurance, or defence - or that have internal cyber"
+      ],
+      [
+        "of cyber security products or services in Ireland,",
+        "",
+        ""
+      ],
+      [
+        "",
+        "28%\nMICRO",
+        "security operations or product development"
+      ],
+      [
+        "outlining key features within the sector by:",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "teams."
+      ],
+      [
+        "–   Size (Large and SMEs)",
+        "",
+        ""
+      ],
+      [
+        "",
+        "0%\n10%\n20%\n30%\n40%",
+        "The rationale underpinning the need to provide"
+      ],
+      [
+        "–   Dedicated and Diversified Status",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "this distinction is attributable to seeking to"
+      ],
+      [
+        "–   Company Background (Country of Origin)",
+        "",
+        "understand how firms either set up to solely"
+      ],
+      [
+        "",
+        "",
+        "provide cyber security services or to provide cyber"
+      ],
+      [
+        "–   Products and Services Offered (Taxonomy)",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Ireland’s cyber security sector consists of a high",
+        ""
+      ],
+      [
+        "",
+        "",
+        "security as one product or service among others,"
+      ],
+      [
+        "",
+        "proportion (44%) of large companies. This is",
+        ""
+      ],
+      [
+        "",
+        "",
+        "which could impact the firm’s size, scale, growth,"
+      ],
+      [
+        "",
+        "significant when compared to the wider Irish",
+        ""
+      ],
+      [
+        "",
+        "",
+        "and market activity."
+      ],
+      [
+        "",
+        "economy where SMEs typically account for over",
+        ""
+      ]
+    ],
+    "accuracy": 99.99999999999986,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 13,
+    "data": [
+      [
+        "FIGURE 3.2 NUMBER OF FIRMS BY DEDICATED / DIVERSIFIED STATUS",
+        "NUMBER OF FIRMS BY HEADQUARTERED LOCATION"
+      ],
+      [
+        "",
+        "Ireland has a reputation for being an attractive \nIn total, 240 domestic, or Irish-headquartered, firms"
+      ],
+      [
+        "Figure 3.2 shows that 160 (33%) of total firms are",
+        ""
+      ],
+      [
+        "DEDICATED",
+        "investment location for foreign firms seeking to \nwere identified, which is almost half (49%) of all firms"
+      ],
+      [
+        "33%\ndedicated (pure-play) and fully attribute their",
+        ""
+      ],
+      [
+        "",
+        "establish a European base with a well-educated, \nengaging in the cyber security sector in Ireland."
+      ],
+      [
+        "employment and revenue to activity within the",
+        ""
+      ],
+      [
+        "",
+        "English-speaking workforce, with access to the"
+      ],
+      [
+        "cyber security sector. The other 329 (67%) firms",
+        "As shown in Figure 3.4, firms headquartered in"
+      ],
+      [
+        "",
+        "EU market. To understand the ownership of"
+      ],
+      [
+        "are diversified and offer cyber security products",
+        "the United States make up the second-largest"
+      ],
+      [
+        "",
+        "companies, whether they are domestic or foreign,"
+      ],
+      [
+        "or services as part of a wider offering or have",
+        "proportion (139 firms, 28%) operating in Ireland,"
+      ],
+      [
+        "",
+        "the research explores the country location of the"
+      ],
+      [
+        "DIVERSIFIED",
+        ""
+      ],
+      [
+        "internal cyber security operations or product",
+        "followed by the United Kingdom8 (53 firms, 11%),"
+      ],
+      [
+        "",
+        "‘headquartered’ or ‘parent’ firm involved in each of"
+      ],
+      [
+        "67%",
+        ""
+      ],
+      [
+        "development teams.",
+        "and other European countries (30 firms, 6%)."
+      ],
+      [
+        "",
+        "the cyber security businesses identified."
+      ]
+    ],
+    "accuracy": 99.99999999999993,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 13,
+    "data": [
+      [
+        "",
+        "L A R G E",
+        "M E D I U M",
+        "S M A L L",
+        "",
+        "M I C R O",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "100%",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "240",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "50%",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "90%",
+        "",
+        "",
+        "£51M",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "49%",
+        "",
+        "",
+        "£51M",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "£46M",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "80%",
+        "87%",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "£46M",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "40%",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "70%",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "60%",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "67%",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "30%",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "61%",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "60%",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "50%",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "60%",
+        "39%",
+        "NO. OF FIRMS BY\n HEADQUARTERED COUNTRY",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "60%",
+        "39%"
+      ],
+      [
+        "40%",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "20%",
+        "",
+        "139",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "40%",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "30%",
+        "",
+        "",
+        "40%",
+        "",
+        "39%",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "33%",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "40%",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "28%",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "53",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "accuracy": 98.10140050325059,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 14,
+    "data": [
+      [
+        "TABLE 3.1 NUMBER OF FIRMS BY LOCATION AND BY SIZE",
+        "",
+        "3.3 PRODUCTS AND SERVICES (TAXONOMY)"
+      ],
+      [
+        "Table 3.1 presents the size of firms by foreign-owned and domestic status.  This highlights the size",
+        "",
+        "As set out in Section 2, six key areas of products \nClassification of activity across taxonomy groups is"
+      ],
+      [
+        "difference between foreign-owned and domestic companies and indicates the relative importance of",
+        "",
+        "and services offered within Ireland’s cyber security \npresented in Figure 3.5, suggesting that c. one-third"
+      ],
+      [
+        "large international investment into Ireland, as well as the scale of domestic Irish SMEs working in the cyber",
+        "",
+        "ecosystem have been identified, in addition to \nof Ireland’s cyber security firms provide managed"
+      ],
+      [
+        "security sector.",
+        "",
+        "an ‘other’ classification to include internal cyber \nsecurity or advisory services, or secure applications,"
+      ],
+      [
+        "",
+        "",
+        "security operations, product development, R&D, or \nnetworks, and cloud environments."
+      ],
+      [
+        "",
+        "",
+        "recruitment."
+      ],
+      [
+        "",
+        "",
+        "A further 28% offer risk, compliance, or fraud services."
+      ],
+      [
+        "",
+        "",
+        "An analysis of firm activity was conducted using this \nThis is an area that is likely to grow with increased"
+      ],
+      [
+        "FOREIGN-OWNED",
+        "",
+        ""
+      ],
+      [
+        "DOMESTIC FIRMS",
+        "ALL FIRMS",
+        ""
+      ],
+      [
+        "",
+        "",
+        ""
+      ],
+      [
+        "FIRMS",
+        "",
+        "taxonomy 10,  with firms grouped based on available \nintegration of technology, in addition to regulation,"
+      ],
+      [
+        "",
+        "",
+        "company descriptions and relevant web data. \nand the need for compliance with international"
+      ],
+      [
+        "",
+        "",
+        "standards with respect to payment, identity, and data"
+      ],
+      [
+        "",
+        "",
+        "protection."
+      ],
+      [
+        "Large (250 FTEs or more)\n194 (89%)9\n23 (11%)",
+        "217",
+        ""
+      ]
+    ],
+    "accuracy": 98.53865040547012,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 15,
+    "data": [
+      [
+        "ATHLONE",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "Cork",
+        "129",
+        "37",
+        "92",
+        "7"
+      ],
+      [
+        "",
+        "Dublin City University",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Technological University",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Trinity College Dublin",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "of the Shannon",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Dublin Business School",
+        "Galway",
+        "39",
+        "8",
+        "31",
+        "5"
+      ],
+      [
+        "GALWAY",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "University College Dublin",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Galway-Mayo Institute",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Technology University Dublin",
+        "Dublin",
+        "397",
+        "100",
+        "297",
+        "4"
+      ],
+      [
+        "of Technology",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "NUI Galway",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "Limerick",
+        "30",
+        "3",
+        "27",
+        "3"
+      ],
+      [
+        "KILDARE",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Maynooth University",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "CARLOW",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "Belfast",
+        "86",
+        "31",
+        "55",
+        "3"
+      ]
+    ],
+    "accuracy": 100.0,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 15,
+    "data": [
+      [
+        "LETTERKENNY",
+        "DUNDALK",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "TABLE 3.2 NUMBER OF OFFICES BY COUNTY",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Letterkenny Institute of Technology",
+        "Dundalk Institute of Technology",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "SLIGO",
+        "",
+        "",
+        "",
+        "NO. OF OFFICES",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "NO. OF CYBER",
+        "",
+        "NO. OF OFFICES",
+        "BUSINESSES PER"
+      ],
+      [
+        "",
+        "",
+        "REGION",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "SECURITY OFFICES",
+        "(DEDICATED FIRMS)",
+        "(DIVERSIFIED FIRMS)",
+        "10K POPULATION"
+      ],
+      [
+        "Institute of Technology Sligo",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "DUBLIN",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "ATHLONE",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "Cork",
+        "129",
+        "37",
+        "92",
+        "7"
+      ],
+      [
+        "",
+        "Dublin City University",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Technological University",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Trinity College Dublin",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "of the Shannon",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Dublin Business School",
+        "Galway",
+        "39",
+        "8",
+        "31",
+        "5"
+      ],
+      [
+        "GALWAY",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "University College Dublin",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Galway-Mayo Institute",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Technology University Dublin",
+        "Dublin",
+        "397",
+        "100",
+        "297",
+        "4"
+      ],
+      [
+        "of Technology",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "NUI Galway",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "Limerick",
+        "30",
+        "3",
+        "27",
+        "3"
+      ],
+      [
+        "KILDARE",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Maynooth University",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "CARLOW",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "Belfast",
+        "86",
+        "31",
+        "55",
+        "3"
+      ],
+      [
+        "",
+        "Institute of Technology Carlow",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "LIMERICK",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "Ireland",
+        "734",
+        "191",
+        "543",
+        "1.5"
+      ],
+      [
+        "University of Limerick",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "WATERFORD",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "accuracy": 99.05881099987904,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 16,
+    "data": [
+      [
+        "",
+        "The Galway region has the second-highest number of firms per capita and hosts key"
+      ],
+      [
+        "The Dublin region has a higher number of firms than any other county in Ireland and",
+        ""
+      ],
+      [
+        "",
+        "educational assets, such as the Galway-Mayo Institute of Technology and the National"
+      ],
+      [
+        "is home to many of the country’s largest tech MNCs and financial services companies",
+        ""
+      ],
+      [
+        "",
+        "University of Ireland Galway. The region is home to Hewlett-Packard’s Global Cyber"
+      ],
+      [
+        "with growing cyber security teams, such as Microsoft, Amazon and Zurich. There is a",
+        ""
+      ],
+      [
+        "",
+        "Defence Centre."
+      ],
+      [
+        "strong base of indigenous SMEs, in particular MSSPs such as Integrity 360 and Ward",
+        ""
+      ],
+      [
+        "Solutions. These companies hire talent from the universities in the region including",
+        ""
+      ],
+      [
+        "Technological University Dublin, University College Dublin, and Dublin Business",
+        ""
+      ],
+      [
+        "School who have dedicated cyber security courses. It is home to research assets such",
+        ""
+      ],
+      [
+        "as the CeADAR Centre of Applied AI and the Centre for Cybersecurity and Cybercrime",
+        ""
+      ],
+      [
+        "Investigation in UCD and the newly established Collaboratory at TUD. Ireland’s",
+        ""
+      ],
+      [
+        "National Cyber Security Centre is also based in Dublin. Across each of the taxonomy",
+        ""
+      ],
+      [
+        "groups, it is home to c.50% of all offices.",
+        ""
+      ],
+      [
+        "",
+        "The Limerick region hosts 30 offices and education and research assets such as the"
+      ]
+    ],
+    "accuracy": 100.0,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 17,
+    "data": [
+      [
+        "",
+        "",
+        "This figure has been estimated using:"
+      ],
+      [
+        "Ireland’s Cyber Security Sector",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "Revenue figures available for dedicated (100%) cyber security firms that publish annual"
+      ],
+      [
+        "",
+        "",
+        "accounts."
+      ],
+      [
+        "4.1",
+        "",
+        ""
+      ],
+      [
+        "INTRODUCTION",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "Revenue figures available for diversified cyber security firms (multiplied by the estimate of the"
+      ],
+      [
+        "",
+        "",
+        "proportion of the firm’s activity related to cyber security)."
+      ],
+      [
+        "This section provides an overview of the",
+        "We also undertake benchmarking, which explores",
+        ""
+      ],
+      [
+        "",
+        "",
+        "Reported cyber security revenue estimated (for the most recent financial year) through the"
+      ],
+      [
+        "economic contribution that the cyber security",
+        "the size and scale of the Republic of Ireland’s",
+        ""
+      ],
+      [
+        "",
+        "",
+        "business survey undertaken in 2021."
+      ],
+      [
+        "sector generates for the wider Irish economy.",
+        "cyber security sector against five other regions",
+        ""
+      ],
+      [
+        "This includes an estimate of:",
+        "and countries, including the UK, Northern Ireland,",
+        ""
+      ],
+      [
+        "",
+        "the United States, Estonia, and Israel.",
+        ""
+      ],
+      [
+        "–   Total cyber security related revenue in Ireland.",
+        "",
+        ""
+      ],
+      [
+        "",
+        "These figures are estimates by Perspective",
+        ""
+      ],
+      [
+        "",
+        "",
+        "The nature of company data available means this is an estimate only and should be reviewed annually."
+      ],
+      [
+        "–   Cyber security related employment in Ireland.",
+        "Economics for the most recent year (2021)",
+        ""
+      ],
+      [
+        "",
+        "",
+        "We also note that revenue on a per capita basis compares strongly to the UK and Northern Ireland."
+      ],
+      [
+        "",
+        "unless otherwise stated.",
+        ""
+      ],
+      [
+        "",
+        "",
+        "This is explored further within Section 4.6 Benchmarking."
+      ],
+      [
+        "–   Gross Value Added (a measure of productivity)",
+        "",
+        ""
+      ]
+    ],
+    "accuracy": 98.45262506263916,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 18,
+    "data": [
+      [
+        "The following charts explore the extent of cyber security employment by the headquartered location,",
+        "CYBER SECURITY EMPLOYMENT (BY",
+        "For example, larger companies may influence the"
+      ],
+      [
+        "dedicated and diversified status, and by size. A granular breakdown of employment across Ireland’s",
+        "DEDICATED AND DIVERSIFIED STATUS):",
+        "broader demand for cyber security professionals"
+      ],
+      [
+        "sub-regions is not provided due to data limitations.",
+        "",
+        "and also have the capacity to draw upon skills"
+      ],
+      [
+        "",
+        "",
+        "interventions such as retraining."
+      ],
+      [
+        "",
+        "Figure 4.2 highlights that employment within",
+        ""
+      ],
+      [
+        "",
+        "Ireland’s cyber security sector is relatively split",
+        ""
+      ],
+      [
+        "",
+        "",
+        "However, SMEs may also require support to attract"
+      ],
+      [
+        "CYBER SECURITY EMPLOYMENT (BY HEADQUARTERED LOCATION):",
+        "between dedicated (pure-play) and diversified",
+        ""
+      ],
+      [
+        "",
+        "",
+        "talent to their teams, or to nurture internal talent."
+      ],
+      [
+        "",
+        "firms. This highlights the importance of growing",
+        ""
+      ],
+      [
+        "",
+        "",
+        "Policy-makers may seek to explore how to further"
+      ],
+      [
+        "",
+        "the cyber security ecosystem through support for",
+        ""
+      ],
+      [
+        "",
+        "",
+        "encourage entrepreneurialism and opportunities"
+      ],
+      [
+        "",
+        "both pure-play firms and also cyber security teams",
+        ""
+      ],
+      [
+        "However, over 2,100 roles are supported by Irish \nFigure 4.1 sets out that over seven in ten roles in",
+        "",
+        "for individuals to establish start-ups and scale-ups"
+      ],
+      [
+        "",
+        "within broader firms.",
+        ""
+      ],
+      [
+        "owned firms, which reflects a strong base to \nthe cyber security sector in Ireland are supported",
+        "",
+        "within the ecosystem."
+      ],
+      [
+        "support domestic firm growth and expansion of \nby foreign-owned firms, reflecting the importance",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "Some of the challenges and opportunities with"
+      ],
+      [
+        "of FDI to Ireland’s economy. This is particularly \ntheir cyber security teams.",
+        "",
+        ""
+      ],
+      [
+        "",
+        "FIGURE 4.2 NUMBER OF CYBER",
+        ""
+      ],
+      [
+        "",
+        "",
+        "respect to cyber security skills and employment are"
+      ],
+      [
+        "pronounced among US-owned firms, which",
+        "",
+        ""
+      ],
+      [
+        "",
+        "SECURITY EMPLOYEES BY DEDICATED &",
+        ""
+      ],
+      [
+        "",
+        "",
+        "explored further in Section 7."
+      ],
+      [
+        "support approximately 55% of roles in the sector",
+        "",
+        ""
+      ],
+      [
+        "",
+        "DIVERSIFIED STATUS",
+        ""
+      ],
+      [
+        "(over 4,000 FTEs).",
+        "",
+        ""
+      ]
+    ],
+    "accuracy": 99.99306783236602,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 18,
+    "data": [
+      [
+        "",
+        "DIVERSIFIED",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "EMPLOYEES BY COMPANY SIZE",
+        ""
+      ],
+      [
+        "FIGURE 4.1 NUMBER OF CYBER SECURITY EMPLOYEES BY COUNTRY OF ORIGIN",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "3,983",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "(5 4%)",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "6,000",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "5,304"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "72%"
+      ],
+      [
+        "4,046",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "5,000",
+        ""
+      ],
+      [
+        "55%",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "4,000",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "DEDICATED",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "4,000",
+        ""
+      ],
+      [
+        "",
+        "",
+        "3,368",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "(46%)",
+        "",
+        "",
+        ""
+      ],
+      [
+        "3,000",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "ESTIMATED CYBER SECURITY EMPLOYMENT",
+        "3,000",
+        ""
+      ],
+      [
+        "2,101",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "2,000",
+        ""
+      ],
+      [
+        "ESTIMATED CYBER SECURITY EMPLOYMENT\n29%",
+        "Source: Perspective Economics",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "accuracy": 96.56969862476998,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 19,
+    "data": [
+      [
+        "This study is a baseline and is the first estimate of the GVA of the cyber security sector in Ireland. Company",
+        "",
+        "",
+        ""
+      ],
+      [
+        "accounts within Ireland can often capture global or international economic activity, and we have therefore",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "NUMBER OF FIRMS",
+        "EMPLOYMENT"
+      ],
+      [
+        "adjusted the estimates to account for this.",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Total:",
+        "489",
+        "7,351"
+      ],
+      [
+        "In other words, the estimated Gross Value Added reflects the economic contribution of the 489 cyber",
+        "",
+        "",
+        ""
+      ],
+      [
+        "security firms, and their c. 7,351 staff employed in Ireland and relates to cyber security activity only.",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Dedication of Service",
+        "N\n%",
+        "N\n%"
+      ],
+      [
+        "In terms of the current GVA, we estimate that Ireland’s cyber security sector generated approximately",
+        "",
+        "",
+        ""
+      ],
+      [
+        "€1.1bn in 2021.",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "160\n33%",
+        "3,368\n46%"
+      ],
+      [
+        "",
+        "Dedicated Cyber Security Services",
+        "",
+        ""
+      ],
+      [
+        "The table below sets out average salaries 11 advertised for cyber security roles in Ireland, estimated GVA",
+        "",
+        "",
+        ""
+      ],
+      [
+        "per employee, and the total estimate for sector-wide GVA in Ireland.",
+        "Diversified Services That Include",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "329\n67%",
+        "3,983\n54%"
+      ],
+      [
+        "",
+        "a Cyber Security Offering",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Country of Origin",
+        "",
+        ""
+      ],
+      [
+        "TABLE 4.1 IRELAND CYBER SECURITY SECTOR GVA ESTIMATE (2021)",
+        "",
+        "",
+        ""
+      ],
+      [
+        "(AND PER CAPITA)",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Domestic Firms",
+        "240\n49%",
+        "2,101\n29%"
+      ]
+    ],
+    "accuracy": 99.57524737128851,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 20,
+    "data": [
+      [
+        "TABLE 4.3 TAXONOMY SUMMARY",
+        "",
+        "",
+        "",
+        "4.6 BENCHMARKING",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "This section explores the cyber security sector in Ireland against other notable cyber security regions and",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "SERVICES OFFERED (TAXONOMY GROUPS)",
+        "NO. OF FIRMS",
+        "% OF FIRMS",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "provides insight and comparison (where possible) between areas including the UK (incl. Northern Ireland),",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "the United States, Estonia, and Israel.",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Managed Security Service Provision and Advisory Services",
+        "174",
+        "36%",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Securing Applications, Networks and Cloud Environments",
+        "151",
+        "31%",
+        "",
+        "TABLE 4.5 CYBER SECURITY SECTORAL COMPARISON (WHERE DATA IS",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "AVAILABLE / COMPARABLE)",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Risk, Compliance and Fraud",
+        "138",
+        "28%",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "NO. OF FIRMS",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Threat Intelligence, Monitoring, Detection and Analysis",
+        "129",
+        "26%",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "(PER 100,000",
+        "NUMBER OF",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "SECTOR",
+        "",
+        "AVERAGE"
+      ],
+      [
+        "",
+        "",
+        "",
+        "REGION",
+        "",
+        "EMPLOYEES",
+        "",
+        "SECTOR GVA",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "NATIONAL",
+        "",
+        "REVENUE",
+        "",
+        "SALARY"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "POPULATION)",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Operation Technology Security and Connected Devices",
+        "64",
+        "13%",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Identification, Authentication and Access Control",
+        "",
+        "",
+        "Ireland",
+        "489 (9.7)12",
+        "7,351",
+        "€2.1bn",
+        "€1.1bn",
+        "€75k"
+      ],
+      [
+        "",
+        "56",
+        "11%",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Other Firms",
+        "92",
+        "19%",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "accuracy": 91.59325995756294,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 20,
+    "data": [
+      [
+        "Total estimate GVA:",
+        "€1.1bn",
+        ""
+      ],
+      [
+        "",
+        "",
+        "12  Worldometer (2022). ‘Ireland Population (2022) – Worldometer’. Available at: https://www.worldometers.info/world-population/ireland-population/"
+      ],
+      [
+        "Total revenue estimate:",
+        "€2.1bn",
+        ""
+      ],
+      [
+        "",
+        "",
+        "13  Centre for Secure Information Technologies (2021). ‘Northern Ireland Cyber Security Snapshot 2021’. Available at: https://www.qub.ac.uk/ecit/CSIT/"
+      ],
+      [
+        "",
+        "",
+        "About/Filetoupload,1077295,en.pdf"
+      ],
+      [
+        "",
+        "",
+        "14 Northern Ireland Research and Statistics Agency (2019). ‘NISRA Statistical Bulletin’. Available at: https://www.nisra.gov.uk/sites/nisra.gov.uk/files/"
+      ],
+      [
+        "",
+        "",
+        "publications/MYE20-Bulletin.pdf"
+      ],
+      [
+        "",
+        "",
+        "15 Department for Digital, Culture, Media and Sport (2022). ‘UK Cyber Security Sectoral Analysis 2022:. Available at: https://www.gov.uk/government/"
+      ],
+      [
+        "",
+        "",
+        "publications/cyber-security-sectoral-analysis-2022"
+      ],
+      [
+        "",
+        "",
+        "16 Worldometer (2022). ‘U.K. Population (2022) – Worldometer’. Available at: https://www.worldometers.info/world-population/uk-"
+      ],
+      [
+        "",
+        "",
+        "population/#:~:text=The%20current%20population%20of%20the,year%20according%20to%20UN%20data"
+      ],
+      [
+        "",
+        "",
+        "17 Department for Digital, Culture, Media and Sport (2022). ‘UK Cyber Security Sectoral Analysis 2022:. Available at: https://www.gov.uk/government/"
+      ],
+      [
+        "Source: Perspective Economics, Cyber Ireland",
+        "",
+        "publications/cyber-security-sectoral-analysis-2022"
+      ]
+    ],
+    "accuracy": 100.0,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 21,
+    "data": [
+      [
+        "COMPARATOR REGION",
+        "",
+        "COMPARATOR REGION",
+        ""
+      ],
+      [
+        "Northern Ireland",
+        "Key Cluster Regions: Belfast, Derry",
+        "",
+        "The UK is well placed to support cyber security start-ups through a range"
+      ],
+      [
+        "",
+        "",
+        "",
+        "of government, industry and academic support services. These include"
+      ],
+      [
+        "",
+        "Key Comparisons: The Republic of Ireland is home to nearly 5 times as many",
+        "",
+        "initiatives to support early-stage ideas and start-ups (e.g., HutZero, Cyber 101,"
+      ],
+      [
+        "",
+        "cyber security firms as Northern Ireland and has more firms per capita. GVA",
+        "",
+        "CyberASAP). The UK’s Department for Digital, Culture, Media and Sports"
+      ],
+      [
+        "",
+        "per employee is also higher in Ireland at €150k, compared to NI’s €82k, and",
+        "",
+        "also support a range of initiatives tailored towards companies with high-"
+      ],
+      [
+        "",
+        "the average salary is c.€75k in comparison to NI’s c. €55k. The sector in both",
+        "",
+        "growth potential, such as the NCSC Cyber Accelerator, the London Office"
+      ],
+      [
+        "",
+        "regions is shaped heavily by foreign direct investment as 70% of employment",
+        "",
+        "for Rapid Cybersecurity Advancement (LORCA)."
+      ],
+      [
+        "",
+        "in Ireland is FDI supported, compared to 79% in Northern Ireland.",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "Ireland should support the development of its domestic R&D and business"
+      ],
+      [
+        "",
+        "Key Strength: Northern Ireland is the home of the well-respected UK wide",
+        "",
+        "support services, allocating greater public spend to the development of"
+      ],
+      [
+        "",
+        "innovation and knowledge centre for cyber security CSIT, affiliated with",
+        "",
+        "cyber security capabilities."
+      ],
+      [
+        "",
+        "Queens University Belfast and the UK National Cyber Security Centre.",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Note the activity at CSIT – basic research, applied research, post-grad, PhDs,",
+        "",
+        ""
+      ],
+      [
+        "",
+        "supporting start-ups & innovation.",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "United States",
+        "Key Cluster Regions: Virginia, Texas, Nevada"
+      ],
+      [
+        "",
+        "Northern Ireland has set a goal to become one of the leading cyber security",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "Key Comparisons: There are an estimated 3,500 cyber security firms in the"
+      ],
+      [
+        "",
+        "economies globally, recognising and building on NI’s “blend of world-class",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "US, compared to the 491 in Ireland."
+      ],
+      [
+        "",
+        "talent, leading forensic science expertise and tech re-search excellence”, to",
+        "",
+        ""
+      ],
+      [
+        "",
+        "achieve 5,000 cyber security job roles by 2030.",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "Key Strength: The US market is of key significance to the Irish economy, and"
+      ]
+    ],
+    "accuracy": 99.99999999999993,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 22,
+    "data": [
+      [
+        "COMPARATOR REGION",
+        "",
+        "COMPARATOR REGION",
+        ""
+      ],
+      [
+        "Estonia",
+        "Number of known firms:  55 domestic SMEs 20",
+        "",
+        "In 2016, Israel successfully attracted 20% of global FDI related to cyber"
+      ],
+      [
+        "",
+        "",
+        "",
+        "security and is home to the largest concentration of cyber security start-ups"
+      ],
+      [
+        "",
+        "Key Strengths: The permeation of digital culture across Estonian society has",
+        "",
+        "and investment, and has exported c.$6.5bn dollars’ worth of cyber security"
+      ],
+      [
+        "",
+        "allowed its citizens to interact with the state almost exclusively in an online",
+        "",
+        "technology, at a time when Ireland was estimated as exporting €200m23."
+      ],
+      [
+        "",
+        "environment through a personal digital identification card, and demonstrates",
+        "",
+        ""
+      ],
+      [
+        "",
+        "how a state can proactively engage with the private sector to increase",
+        "",
+        "Key factors attributed to supporting Israel’s success include government"
+      ],
+      [
+        "",
+        "resilience and prevent cybercrime.21 The cyberattack against the Estonian",
+        "",
+        "support in coordinating the sector to drive business growth, use of the"
+      ],
+      [
+        "",
+        "state in 2007 resulted in a coordinated reassessment of the nation’s approach",
+        "",
+        "military as an incubator space, supporting multi-disciplinary collaboration,"
+      ],
+      [
+        "",
+        "to cyber security, which saw greater cooperation between volunteers,",
+        "",
+        "and long-term investment in education to support a sustainable pipeline"
+      ],
+      [
+        "",
+        "government, and the private sector to ensure wider society was digitally",
+        "",
+        "of talent."
+      ],
+      [
+        "",
+        "literate and the online environment secure.",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "Ireland should develop a long-term education pathway to ensure there is"
+      ],
+      [
+        "",
+        "Ireland should learn from the Estonian approach to national cyber security,",
+        "",
+        "a pipeline of new talent entering the sector."
+      ],
+      [
+        "",
+        "promoting cyber security due diligence across all aspects of society. This",
+        "",
+        ""
+      ],
+      [
+        "",
+        "will reduce the threat of future attacks on the state and promote better",
+        "",
+        ""
+      ],
+      [
+        "",
+        "integration of technology across society.",
+        "",
+        ""
+      ]
+    ],
+    "accuracy": 99.99999999999997,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 23,
+    "data": [
+      [
+        "",
+        "5.2  DEMAND FOR CYBER SECURITY",
+        ""
+      ],
+      [
+        "05",
+        "",
+        ""
+      ],
+      [
+        "",
+        "As set out above, we estimate there are",
+        "There are a wide range of studies exploring the"
+      ],
+      [
+        "",
+        "",
+        ""
+      ],
+      [
+        "Labour Market Overview",
+        "approximately 7,351 employees in the cyber",
+        "shortfall in cyber security talent, against a backdrop"
+      ],
+      [
+        "",
+        "security sector in Ireland. This is closely aligned",
+        "of increased demand. Indeed, one of the most"
+      ],
+      [
+        "",
+        "to the National Cyber Security Strategy, which",
+        "significant factors leading to data breaches across"
+      ],
+      [
+        "",
+        "estimated approximately 6,500 employees in",
+        "digital structures globally is the lack of training of"
+      ],
+      [
+        "",
+        "2019/20.",
+        "non-technical employees and the lack of highly"
+      ],
+      [
+        "5.1",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "skilled cybersecurity professionals.24"
+      ],
+      [
+        "INTRODUCTION",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Whilst this study is a baseline, this suggests that the",
+        ""
+      ],
+      [
+        "",
+        "cyber security sector is growing (with respect to",
+        "The ISC2 Cybersecurity Workforce Study (2021)25"
+      ],
+      [
+        "This section explores Ireland’s cyber security labour",
+        "",
+        ""
+      ],
+      [
+        "",
+        "the workforce) in Ireland by a similar magnitude to",
+        "estimates that Ireland has an annual shortfall of"
+      ],
+      [
+        "market in relation to the size of the workforce, and",
+        "",
+        ""
+      ],
+      [
+        "",
+        "other countries. We would estimate this growth in",
+        "approximately 10,000 people in cyber security"
+      ],
+      [
+        "demand for talent. It also explores the current",
+        "",
+        ""
+      ],
+      [
+        "",
+        "the region of c. 10% per annum. This is reserved in",
+        "roles (across the broader economy). This is also"
+      ],
+      [
+        "demand for cyber security skills both in Ireland and",
+        "",
+        ""
+      ],
+      [
+        "",
+        "comparison to growth ambitions among surveyed",
+        "explored in the Cyber Ireland Cyber Security"
+      ],
+      [
+        "globally, and the potential opportunities that this",
+        "",
+        ""
+      ],
+      [
+        "",
+        "firms, with 83% of firms surveyed (n=76) predicting",
+        "Skills Report 2021.26"
+      ],
+      [
+        "can generate.",
+        "",
+        ""
+      ],
+      [
+        "",
+        "growth, half of all firms expecting to grow at a rate",
+        ""
+      ]
+    ],
+    "accuracy": 100.0000000000001,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 24,
+    "data": [
+      [
+        "FIGURE 5.1 NUMBER OF JOB POSTINGS (DECEMBER 2021)",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "Excluding recruitment firms, key advertisers",
+        "Globally, the increased gap in the skills market"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "identified through LinkedIn job postings for",
+        "has led several multinational firms to engage with"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "cyber security related roles include EY (27 posts),",
+        "education to support upskilling and reskilling in"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "818",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "Amazon (26), State Street (18), BAE Systems",
+        "the market. Microsoft has launched a scheme in"
+      ],
+      [
+        "800",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "Applied Intelligence (17), Acronis (16), Avanade (15),",
+        "the US to train 250,000 professionals by 202528,"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "Zurich Insurance (13), and TikTok (13).",
+        "an approach it has also taken in Northern Ireland,"
+      ],
+      [
+        "",
+        "599",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "supporting the creation of 85 new jobs.29 Google"
+      ],
+      [
+        "600",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "Our estimates suggest that approximately",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "and IBM are also engaging with the labour market"
+      ],
+      [
+        "",
+        "",
+        "440",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "one in every three hundred people currently",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "to increase skills and train staff, collectively"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "employed in Ireland are engaged in cyber",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "committing to train a quarter of a million staff.30"
+      ],
+      [
+        "NUMBER  OF  POSTS",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "security services.27  In comparison to this,",
+        ""
+      ],
+      [
+        "400",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "in December 2021, approximately one in",
+        "This suggests that industry can engage with"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "every fifty job posts on LinkedIn are directed",
+        "government and academia to increase momentum,"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "towards cyber security professionals.",
+        "and reduce barriers of entry into the sector."
+      ],
+      [
+        "200",
+        "",
+        "",
+        "",
+        "151",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "This suggests a strong demand for staff in the",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "In Ireland, similar training programmes for cyber"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "82",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "sector, with firms competing for talent, which in",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "59",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "53",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "security exist from entry-level programmes"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "10",
+        "",
+        "",
+        "",
+        "turn signals the need for further skills interventions",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "6",
+        "",
+        "",
+        ""
+      ],
+      [
+        "0",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "(such as Future in Tech, CyberQuest, FIT Cyber"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "and supply. It is therefore crucial that Ireland",
+        ""
+      ],
+      [
+        "",
+        "DUBLIN",
+        "DUBLIN",
+        "",
+        "CORK",
+        "CORK",
+        "LIMERICK",
+        "LIMERICK",
+        "GALWAY",
+        "GALWAY",
+        "IRELAND",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "Apprenticeship and Cyber Bootcamp) to industry"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "considers how it can increase the supply of new",
+        ""
+      ],
+      [
+        "",
+        "",
+        "(ONSITE)",
+        "",
+        "",
+        "(ONSITE)",
+        "",
+        "(ONSITE)",
+        "",
+        "(ONSITE)",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "upskilling through Cyber Skills, which aims to train"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "talent to meet this growth.",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "up hundreds of professionals from industry into"
+      ],
+      [
+        "FIGURE 5.2 JOB POST EXPERIENCE LEVEL",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "Assuming comparable growth (+10% compound",
+        "cyber roles within their organisations."
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "annual growth from the current baseline), the Irish",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "It is therefore essential that increased engagement"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "cyber security sector could scale to the region",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "42.4%",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "with industry will be required to ensure that a"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "of 15,000+ cyber security professionals by 2030.",
+        ""
+      ],
+      [
+        "40%",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "pipeline of suitably trained talent can be developed"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "Therefore, thousands of individuals will need to",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "36.8%",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "to support international demand, to support"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "be trained and recruited into the sector to meet",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "domestic markets, and to ensure that other parallel"
+      ],
+      [
+        "",
+        "",
+        "",
+        "87%",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "this demand.",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "sectors are not displaced."
+      ],
+      [
+        "30%",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "accuracy": 97.88206794172686,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 25,
+    "data": [
+      [
+        "to the investor community, and 2021 was a record",
+        "Funding research (2021) explores how the global",
+        ""
+      ],
+      [
+        "",
+        "",
+        "Using Crunchbase data, we have identified twenty dedicated cyber security practices headquartered in"
+      ],
+      [
+        "year for the cyber security market31 in terms of",
+        "cyber security venture capital scene has grown in",
+        ""
+      ],
+      [
+        "",
+        "",
+        "Ireland that have secured external investment (i.e. at least one funding round)."
+      ],
+      [
+        "investment and strategic activities, reflected by",
+        "recent years. It suggests that:",
+        ""
+      ],
+      [
+        "deals, mergers, and Venture Capital (VC) activity,",
+        "",
+        "In total, these twenty firms have raised over $130m (>€110m) in external investment in the last five years."
+      ],
+      [
+        "",
+        "• \nInvestment in cyber security firms has grown",
+        ""
+      ],
+      [
+        "surpassing $20bn in 202132.",
+        "",
+        "Please note some investments are undisclosed, and as such, this figure may be higher."
+      ],
+      [
+        "",
+        "more than ninefold since 2011;",
+        ""
+      ],
+      [
+        "The increased move to working from home,",
+        "",
+        "Some notable investments, which are profiled in Section 6.3, raised include companies such as Tines,"
+      ],
+      [
+        "",
+        "• \nOver $20bn has been raised globally by cyber",
+        ""
+      ],
+      [
+        "alongside spikes in ransomware and critical",
+        "",
+        "4Securitas, Vaultree, and Nova Leah."
+      ],
+      [
+        "",
+        "security firms in 2021;",
+        ""
+      ],
+      [
+        "zero-day vulnerabilities is likely to sustain this",
+        "",
+        ""
+      ],
+      [
+        "global demand for investment in establishing and",
+        "",
+        ""
+      ],
+      [
+        "",
+        "• \nOver three quarters (76%) of investment in",
+        ""
+      ],
+      [
+        "emerging cyber security firms.",
+        "",
+        "6.3 INVESTMENT CASE STUDIES"
+      ],
+      [
+        "",
+        "2020 was raised by US companies, followed",
+        ""
+      ],
+      [
+        "",
+        "by Israel (13%) and the UK (3%).",
+        ""
+      ],
+      [
+        "",
+        "",
+        "An overview of firms that have successfully raised funds in Ireland is presented below. These firms offer a"
+      ]
+    ],
+    "accuracy": 99.99999999999993,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 26,
+    "data": [
+      [
+        "",
+        "These firms reflect several of the core recommendations included within Enterprise Ireland’s European"
+      ],
+      [
+        "",
+        "Cybersecurity Market opportunity mapping exercise.33  Those most relevant include:"
+      ],
+      [
+        "Tines automation solution supports cyber security professionals in managing",
+        ""
+      ],
+      [
+        "and mitigating risks, supporting threat intelligence interventions, vulnerability",
+        ""
+      ],
+      [
+        "management, endpoint detection and response, and fraud analysis and",
+        ""
+      ],
+      [
+        "reporting.",
+        ""
+      ],
+      [
+        "",
+        "Offer products/services that can be included in major ICT companies, integrators, and"
+      ],
+      [
+        "",
+        "Cybersecurity providers’ offer to large customers;"
+      ],
+      [
+        "Tines has successfully raised $41m across 3 funding rounds.",
+        ""
+      ],
+      [
+        "The company received initial funding in Q4 2019 and has since then received",
+        "Ensure compatibility and interoperability with target customer’s systems;"
+      ],
+      [
+        "investment in Q1 2021, and again in Q2.",
+        ""
+      ],
+      [
+        "",
+        "Leverage available networks to gain access to new markets; and"
+      ],
+      [
+        "Investors include Blossom Capital, Accel, Silicon Valley CISO Investments",
+        ""
+      ],
+      [
+        "among others.",
+        ""
+      ],
+      [
+        "",
+        "Capitalise on current “hot” cyber security sub-segments."
+      ]
+    ],
+    "accuracy": 100.0,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 26,
+    "data": [
+      [
+        "Nova Leah develop expert cybersecurity risk assessment solutions specific",
+        "",
+        ""
+      ],
+      [
+        "",
+        "6.4 INVESTMENT SUPPORT LANDSCAPE",
+        ""
+      ],
+      [
+        "for connected medical devices.",
+        "",
+        ""
+      ],
+      [
+        "Nova Leah has successfully raised €6.5m across 3 funding rounds",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Ireland’s domestic tech start-up and scale-up",
+        "Ireland (EI), Ireland’s indigenous SME support"
+      ],
+      [
+        "between Q4 2017 and Q1 2019.",
+        "",
+        ""
+      ],
+      [
+        "",
+        "sector employ c.47k people across c.2,000",
+        "agency, and Venture Capital arm of the government."
+      ],
+      [
+        "",
+        "companies, almost half of which are based outside",
+        ""
+      ],
+      [
+        "Investors include Enterprise Ireland, COSIMO Venture, Sure Valley",
+        "",
+        ""
+      ],
+      [
+        "",
+        "of Dublin. Those employed in scale-up companies",
+        "EI is the largest seed capital investor in Ireland"
+      ],
+      [
+        "Venture, and Kernal Capital.",
+        "",
+        ""
+      ],
+      [
+        "",
+        "are typically in high-value jobs and support wider",
+        "and one of the world’s largest seed-stage Venture"
+      ],
+      [
+        "The firm has recently received backing from the venture arm of US-health",
+        "",
+        "Capitals, which supports indigenous firms with"
+      ],
+      [
+        "",
+        "job creation at a ratio of 5:1.34",
+        ""
+      ],
+      [
+        "giant Northwell Health, a New York healthcare provider with 23 hospitals",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "global ambition."
+      ],
+      [
+        "and 830 outpatient facilities, and has continued ambitions to grow.",
+        "",
+        ""
+      ],
+      [
+        "",
+        "While the COVID-19 pandemic reduced the",
+        ""
+      ],
+      [
+        "",
+        "number of new investments across Ireland (a trend",
+        "EI invests directly in start-up companies and their"
+      ],
+      [
+        "",
+        "that was seen globally)35, previous years suggest",
+        "Growth Capital Team manage investments, as"
+      ],
+      [
+        "",
+        "that Ireland’s technology sector is maturing.",
+        "Limited Partners, into venture capital funds. They"
+      ],
+      [
+        "Vaultree offer encryption as a service that enables firms to communicate",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "directly invest in over 70 High Potential Start-Up"
+      ],
+      [
+        "safely in a manner that supports compliance.",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Investment for cyber firms is likely to increase given",
+        "companies each year and manage a portfolio of"
+      ],
+      [
+        "Vaultree has successfully raised $3.3m in their first funding round during",
+        "the commercial opportunities that exist within the",
+        "over 1300 investments in client companies."
+      ],
+      [
+        "Q4 of 2021.",
+        "",
+        ""
+      ],
+      [
+        "",
+        "sector. 36  Scale-up firms engaged in sectors such",
+        ""
+      ],
+      [
+        "",
+        "as cyber security are unique in that they typically",
+        "EI provides c. 400 supports to firms in Ireland,"
+      ],
+      [
+        "Investors include Enterprise Ireland, Unpopular Ventures, Halo Business",
+        "",
+        ""
+      ],
+      [
+        "",
+        "face a negative cash flow in their early stages, but",
+        "which are signposted in the “Start in Ireland”"
+      ],
+      [
+        "Angel Network, TenEleven Ventures among others.",
+        "",
+        ""
+      ],
+      [
+        "",
+        "are considered vital to support the rapidly evolving,",
+        "service. These include specific support and"
+      ],
+      [
+        "",
+        "open knowledge economy.",
+        "investment for start-ups and scale-ups such as the"
+      ],
+      [
+        "",
+        "",
+        "New Frontiers Programme, Competitive Start Fund"
+      ],
+      [
+        "4Securitas provide a ‘post-perimeter’ security tool that complements a",
+        "In addition to private venture capital, Ireland’s cyber",
+        ""
+      ],
+      [
+        "",
+        "",
+        "(CSF), and Innovative HPSU Fund (Equity)37."
+      ],
+      [
+        "traditional perimeter security model that resides at the application or data",
+        "",
+        ""
+      ],
+      [
+        "",
+        "security sector can seek support from Enterprise",
+        ""
+      ]
+    ],
+    "accuracy": 99.99999999999991,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 27,
+    "data": [
+      [
+        "",
+        "",
+        "TABLE 7.1 GROWTH PROJECTIONS (10% CAGR SCENARIO)",
+        ""
+      ],
+      [
+        "Ireland is well placed as an enterprise-friendly point",
+        "",
+        "",
+        ""
+      ],
+      [
+        "of entry into the European Union and is home",
+        "",
+        "",
+        ""
+      ],
+      [
+        "to a highly-skilled, English-speaking workforce.",
+        "",
+        "GVA",
+        "EMPLOYMENT"
+      ],
+      [
+        "Furthermore, it holds a range of public and",
+        "",
+        "",
+        ""
+      ],
+      [
+        "industry-driven research facilities and is developing",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "2021",
+        "€1,075,523,670 (current estimate)",
+        "7,351 (current estimate)"
+      ],
+      [
+        "a pipeline of talent.",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "2022",
+        "€1,183,076,038 (projection)",
+        "8,086 (projection)"
+      ],
+      [
+        "This section provides an overview of the projected",
+        "",
+        "",
+        ""
+      ],
+      [
+        "growth within Ireland’s cyber security sector",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "2023",
+        "€1,301,383,641",
+        "8,895"
+      ],
+      [
+        "alongside the key market opportunities and",
+        "",
+        "",
+        ""
+      ],
+      [
+        "challenges that exist within the sector that can",
+        "",
+        "",
+        ""
+      ],
+      [
+        "impact a sustainable growth rate.",
+        "2024",
+        "€1,431,522,005",
+        "9,784"
+      ],
+      [
+        "",
+        "2025",
+        "€1,574,674,206",
+        "10,763"
+      ],
+      [
+        "",
+        "2026",
+        "€1,732,141,627",
+        "11,839"
+      ],
+      [
+        "",
+        "2027",
+        "€1,905,355,789",
+        "13,023"
+      ],
+      [
+        "",
+        "2028",
+        "€2,095,891,368",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "14,325"
+      ],
+      [
+        "",
+        "2029",
+        "€2,305,480,505",
+        "15,758"
+      ],
+      [
+        "",
+        "2030",
+        "€2,536,028,556 (c. €2.5bn)",
+        "17,333"
+      ]
+    ],
+    "accuracy": 99.31513463265982,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 28,
+    "data": [
+      [
+        "INDUSTRY ATTITUDE TO GROWTH",
+        "DEVELOPING A TALENT PIPELINE"
+      ],
+      [
+        "Cyber Ireland’s business survey, conducted as part of this research, provides insight into the attitude",
+        "Note that in 2021, Cyber Ireland launched its first ‘Cyber Security Skills Report’. This separate report"
+      ],
+      [
+        "towards growth within Ireland’s cyber security market. In total, 83% of businesses expect that their cyber",
+        "further outlines the need to address cyber security skills shortages in Ireland."
+      ],
+      [
+        "security team will grow over the next twelve months, and more than half (51%) expect that this growth will",
+        ""
+      ],
+      [
+        "",
+        "We provide a summary of some of the key opportunities in Ireland that should be explored collaboratively"
+      ],
+      [
+        "occur at a rate of 25% or higher.",
+        ""
+      ],
+      [
+        "",
+        "between the public and private sector to support growth and to encourage entry into the sector."
+      ]
+    ],
+    "accuracy": 100.0,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 28,
+    "data": [
+      [
+        "Some of the expected avenues to growth include:",
+        ""
+      ],
+      [
+        "",
+        "Ireland should leverage the skill level within its current workforce, as it is home to the"
+      ],
+      [
+        "",
+        "highest ratio of AI talent in Europe 39, and higher than average third-level attainment among"
+      ],
+      [
+        "Expansion of current services through graduate recruitment;",
+        ""
+      ],
+      [
+        "",
+        "30–34-year-olds (55%, in comparison to the EU average of 40%). Overall, it is home to c.30k"
+      ],
+      [
+        "",
+        "professionals with relevant cyber security skills, and c.50 courses developed in line with"
+      ],
+      [
+        "Expansion to meet market requirements (i.e., increased technology use due to the global",
+        ""
+      ],
+      [
+        "",
+        "industry needs."
+      ],
+      [
+        "pandemic);",
+        ""
+      ],
+      [
+        "Expansion supported by larger-scale projects;",
+        "With increased engagement with industry and academia, Ireland can support education and"
+      ],
+      [
+        "",
+        "entry into the sector to ensure demand for skills does not outweigh supply. While there is a"
+      ],
+      [
+        "Merger and acquisition of smaller firms (domestic firms, dedicated to cyber security service",
+        ""
+      ],
+      [
+        "",
+        "strong pipeline of talent in Ireland, more is needed to address the wider shortfall within the"
+      ],
+      [
+        "provision, have been responsible for at least fourteen identified acquisitions to date)38; and",
+        ""
+      ],
+      [
+        "",
+        "cyber security workforce. This could include greater incorporation of security concepts or"
+      ],
+      [
+        "",
+        "training into more general STEM-based or IT-specific courses, targeting core cyber skills such"
+      ],
+      [
+        "Leveraging of international presence to attract further international investment to Ireland.",
+        ""
+      ],
+      [
+        "",
+        "as security analysis, incidence response, and threat intelligence 40. Increased engagement"
+      ],
+      [
+        "",
+        "with both industry and academia could also reduce latency between academic learning and"
+      ],
+      [
+        "",
+        "industry needs."
+      ],
+      [
+        "CHALLENGES TO GROWTH",
+        "Transitioning workers with relevant skills from parallel industries will also support the"
+      ],
+      [
+        "",
+        "maturing sector. This should involve industry schemes, government support, and include"
+      ],
+      [
+        "",
+        "programmes such as Springboard+ and apprentice programmes, such as FastTrack to"
+      ],
+      [
+        "The potential for growth outlined above also presents an important challenge to industry, government,",
+        ""
+      ],
+      [
+        "",
+        "Information Technology (FIT)."
+      ],
+      [
+        "and academia. While responses in Cyber Ireland’s business survey demonstrate optimism and",
+        ""
+      ],
+      [
+        "commitment, key challenges facing the sector were also highlighted. Core challenges are outlined below:",
+        ""
+      ],
+      [
+        "",
+        "Ireland should also promote itself as a destination for learning, incentivising students to"
+      ],
+      [
+        "",
+        "study, and work in Ireland. This exists currently in the form of a 2-years residency visa post-"
+      ],
+      [
+        "",
+        "study, and scholarships that cover up to 50% of tuition fees 41 for applicable cyber security"
+      ],
+      [
+        "",
+        "students. It should be noted that affordability and cost of living can play a role in whether"
+      ],
+      [
+        "61% of respondents noted a personnel-related issue, such as a lack of candidates in the",
+        "Ireland is seen as a viable location for study. Therefore, courses outside of the capital city could"
+      ],
+      [
+        "labour market with the appropriate skill level (41%), competition from other cyber security",
+        "be promoted, or subsidies considered for prospective students."
+      ],
+      [
+        "businesses (33%), lack of non-technical skills (22%), or unaffordable salaries (21%)",
+        ""
+      ],
+      [
+        "",
+        "Ireland could also explore apprenticeship or retraining schemes that support collaboration"
+      ],
+      [
+        "33% of respondents viewed market uncertainty as a barrier to the business, specifically",
+        "between international businesses and academic institutions. This has worked well in Northern"
+      ],
+      [
+        "related to COVID-19 (24%) or the UK’s Exiting from the European Union (11%)",
+        "Ireland, with Microsoft supporting a pre-employment training course with Belfast Met that will"
+      ],
+      [
+        "",
+        "result in c.85 new jobs based within Microsoft’s new Cyber Security Centre."
+      ],
+      [
+        "26% faced issues with raising or securing finance, such as a lack of finance to grow or",
+        ""
+      ]
+    ],
+    "accuracy": 100.00000000000009,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 29,
+    "data": [
+      [
+        "TABLE 7.2 BUSINESS SURVEY – EXPORT REGIONS",
+        "",
+        "",
+        "OPPORTUNITY TO ATTRACT NEW MULTINATIONAL FIRMS"
+      ],
+      [
+        "",
+        "",
+        "FOREIGN-OWNED",
+        "Ireland already has a wide array of assets and \nWhile Ireland’s unique position can be leveraged"
+      ],
+      [
+        "ALL FIRMS",
+        "DOMESTIC FIRMS",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "FIRMS",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "credentials that make it attractive to foreign \nto support its existing connections internationally,"
+      ],
+      [
+        "",
+        "",
+        "",
+        "markets. These include Ireland’s range of pro-\nit can also be used to engage UK-based"
+      ],
+      [
+        "Percentage of surveyed firms that export\n80%",
+        "83%",
+        "79%",
+        "trade and investment policies which encourage \nfirms that have an office in Ireland, or who are"
+      ],
+      [
+        "",
+        "",
+        "",
+        "the development of high-value-added industry \nconsidering setting up an office to support existing"
+      ],
+      [
+        "For firms that export, key regions",
+        "",
+        "",
+        "clusters. Ireland’s national strategy also recognises \nrelationships with EU operations."
+      ],
+      [
+        "",
+        "",
+        "",
+        "the importance of cyber security in supporting"
+      ],
+      [
+        "",
+        "",
+        "",
+        "Currently, there are c.50 UK-based firms with a"
+      ],
+      [
+        "",
+        "",
+        "",
+        "Ireland’s digital economy.43"
+      ],
+      [
+        "Europe incl. EU, EEA, EFTA\n89%",
+        "83%",
+        "100%",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "cyber security team operating in Ireland, including"
+      ],
+      [
+        "",
+        "",
+        "",
+        "Accenture reports that Ireland is home to the \nfirms that offer diversified services such as PwC,"
+      ],
+      [
+        "United Kingdom\n86%",
+        "93%",
+        "87%",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "highest proportion of cybersecurity leaders \nEY, and KPMG, as well as dedicated firms such as"
+      ],
+      [
+        "",
+        "",
+        "",
+        "globally.44  “Leaders” are firms that achieve \nSophos."
+      ],
+      [
+        "North America\n73%",
+        "70%",
+        "80%",
+        "“significantly better results from their cyber security"
+      ],
+      [
+        "",
+        "",
+        "",
+        "UK-based Calligo is a key example of a UK firm"
+      ],
+      [
+        "",
+        "",
+        "",
+        "technology investments than other organisations”,"
+      ],
+      [
+        "",
+        "",
+        "",
+        "expanding into Irish markets. Calligo completed"
+      ],
+      [
+        "Asia-Pacific",
+        "",
+        "",
+        "delivering and developing solutions at the"
+      ],
+      [
+        "61%",
+        "55%",
+        "70%",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "the acquisition of Irish firm Cinnte in November"
+      ],
+      [
+        "",
+        "",
+        "",
+        "highest standard within industry. This showcases"
+      ],
+      [
+        "",
+        "",
+        "",
+        "2020, which is their third acquisition of an Irish firm"
+      ],
+      [
+        "",
+        "",
+        "",
+        "the current skill level of Ireland’s cyber security"
+      ],
+      [
+        "Gulf States\n38%",
+        "33%",
+        "47%",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "in three years as part of a wider growth plan that"
+      ],
+      [
+        "",
+        "",
+        "",
+        "workforce."
+      ],
+      [
+        "",
+        "",
+        "",
+        "includes five other international acquisitions."
+      ],
+      [
+        "32%\nCentral or South America",
+        "23%",
+        "47%",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "The promotion of Ireland as an international"
+      ],
+      [
+        "",
+        "",
+        "",
+        "destination for cyber security is key, as often the"
+      ]
+    ],
+    "accuracy": 99.99999999999983,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 30,
+    "data": [
+      [
+        "services. An analysis of tenders published publicly in Ireland45 was conducted to assess current and historic",
+        ""
+      ],
+      [
+        "demand for cyber security services between 2012 and 2021. Tenders were identified using pre-existing",
+        ""
+      ],
+      [
+        "categories defined by Ruohonen (2020)46 which are based on project CPV codes. The number of tenders",
+        ""
+      ],
+      [
+        "publicly advertised is presented below, showing a tenfold increase in procured projects in a ten-year period:",
+        ""
+      ],
+      [
+        "",
+        "Contracts can be too restrictive for newer firms to engage with: “We have the skills and"
+      ],
+      [
+        "",
+        "experience to compete with the bigger players in the market but as we are a new company"
+      ],
+      [
+        "",
+        "many opportunities have passed us by due to a lack of years in business and revenue"
+      ],
+      [
+        "FIGURE 7.1 NUMBER OF PUBLICLY PROCURED TENDERS",
+        ""
+      ],
+      [
+        "",
+        "currently generated.”; and"
+      ],
+      [
+        "",
+        "Contracts not suitable for SME firms: “A lack of contracts targeted for SMEs”"
+      ]
+    ],
+    "accuracy": 100.0,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 31,
+    "data": [
+      [
+        "GOVERNMENT’S ROLE IN SUPPORTING SECTOR GROWTH",
+        "ATTITUDES TO COLLABORATION"
+      ],
+      [
+        "While Ireland has committed to increasing its \nIncreased collaboration both nationally, and with",
+        "Cyber Ireland’s business survey assesses to which extent firms are engaging with wider networks. Overall:"
+      ],
+      [
+        "budget for cyber security services it should \nwider markets is strategically aligned to goals set",
+        ""
+      ],
+      [
+        "be highlighted that there has been a historic \nout in the EU’s Declaration on “European Data",
+        ""
+      ],
+      [
+        "underspend in Ireland’s public sector on cyber \nGateways as a key element of the EU’s Digital",
+        ""
+      ],
+      [
+        "defence.47\nDecade”50 which commits to:",
+        ""
+      ]
+    ],
+    "accuracy": 100.0,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 31,
+    "data": [
+      [
+        "be highlighted that there has been a historic",
+        "out in the EU’s Declaration on “European Data",
+        ""
+      ],
+      [
+        "underspend in Ireland’s public sector on cyber",
+        "Gateways as a key element of the EU’s Digital",
+        ""
+      ],
+      [
+        "defence.47",
+        "Decade”50 which commits to:",
+        ""
+      ],
+      [
+        "The Global Cyber Security Index (2020)48 is an",
+        "• \nstrengthen international partnerships for",
+        "56% of firms engaged with a cyber security cluster;"
+      ],
+      [
+        "initiative of the International Telecommunication",
+        "connectivity;",
+        ""
+      ],
+      [
+        "",
+        "",
+        "51% engaged with a university, Institute of Technology, or other higher education provider;"
+      ],
+      [
+        "Union that compares national capabilities across",
+        "",
+        ""
+      ],
+      [
+        "",
+        "• \noffer EU data storage and processing services",
+        ""
+      ],
+      [
+        "five core areas: legal measures, technical measures,",
+        "",
+        "44% engaged with a public organisation that offered economic development support (e.g.,"
+      ],
+      [
+        "",
+        "to partners outside of Europe; and",
+        "Enterprise Ireland, local council);"
+      ],
+      [
+        "organisational measures, capacity development,",
+        "",
+        ""
+      ],
+      [
+        "and cooperative measures.",
+        "",
+        ""
+      ],
+      [
+        "",
+        "• \nensure safe and secure connectivity networks.",
+        "35% engaged with other cyber security businesses;"
+      ],
+      [
+        "While the GCI notes that Ireland shows relative",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "33% engaged at meetup events; and"
+      ],
+      [
+        "",
+        "With Ireland’s even split of domestic and foreign-",
+        ""
+      ],
+      [
+        "strength in legal and technical areas it also",
+        "",
+        ""
+      ],
+      [
+        "",
+        "owned firms and Ireland’s data-hosting capabilities,",
+        ""
+      ],
+      [
+        "suggests that more can be done to develop",
+        "",
+        "20% engaged with other public sector bodies."
+      ],
+      [
+        "",
+        "there is an opportunity for the sector to position",
+        ""
+      ],
+      [
+        "national cooperative measures.",
+        "",
+        ""
+      ]
+    ],
+    "accuracy": 99.99999999999993,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 32,
+    "data": [
+      [
+        "08",
+        ""
+      ],
+      [
+        "Key Findings and",
+        ""
+      ],
+      [
+        "",
+        "We have identified 489 firms offering a product or service within the sector, or that employ"
+      ],
+      [
+        "",
+        ""
+      ],
+      [
+        "Recommendations",
+        "cyber security professionals into their wider R&D teams."
+      ],
+      [
+        "",
+        "Of the 7,351 employees in the sector, 71% are employed in a firm headquartered overseas."
+      ],
+      [
+        "",
+        "US-headquartered firms, in particular, play a pivotal in shaping the sector, supporting 55%"
+      ],
+      [
+        "",
+        "of all employment."
+      ],
+      [
+        "This section provides an overview of key findings",
+        ""
+      ],
+      [
+        "identified within the project, alongside some",
+        "The number of large multinationals is significantly higher than in other studies, which shows"
+      ],
+      [
+        "recommendations to help stimulate and sustain",
+        "potential for team-based growth for foreign-owned firms in Ireland, while Irish firms are"
+      ],
+      [
+        "future growth in the industry.",
+        "typically SMEs, suggesting they would benefit from support services to increase their size"
+      ],
+      [
+        "",
+        "and scale."
+      ],
+      [
+        "",
+        "There are 734 offices across the country, mainly concentrated in Dublin, Cork, Galway,"
+      ],
+      [
+        "",
+        "and Limerick but with emerging growth nationwide. While Dublin is home to more offices"
+      ],
+      [
+        "",
+        "overall, both Cork and Galway have more firms per capita and host a range of assets that"
+      ],
+      [
+        "",
+        "support the development of a thriving cyber security ecosystem."
+      ],
+      [
+        "",
+        "The cyber security sector is currently generating approximately €1.1bn in direct GVA for the"
+      ],
+      [
+        "",
+        "Irish economy."
+      ],
+      [
+        "",
+        "GVA per employee within the cyber security sector is strong in Ireland (€150k) signalling a"
+      ],
+      [
+        "",
+        "productive workforce. This compares favourably to the UK estimate of c. £100k (c. €120k)."
+      ]
+    ],
+    "accuracy": 100.00000000000003,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 33,
+    "data": [
+      [
+        "Ireland is well placed as an enterprise-friendly point of entry into the European Union and is",
+        ""
+      ],
+      [
+        "",
+        "Findings from Cyber Ireland’s business survey suggest that over half of firms surveyed"
+      ],
+      [
+        "home to a highly-skilled, English-speaking workforce.",
+        ""
+      ],
+      [
+        "",
+        "have staff-related issues, including lack of suitable candidates, skill-level, and unaffordable"
+      ],
+      [
+        "",
+        "salaries."
+      ],
+      [
+        "Ireland has a range of pro-trade and investment policies which encourage the development",
+        ""
+      ],
+      [
+        "of high-value-added industry clusters, and the national strategy recognises the importance of",
+        ""
+      ],
+      [
+        "",
+        "There are a wide range of studies exploring the shortfall in cyber security talent, against"
+      ],
+      [
+        "cyber security in supporting Ireland’s digital economy. It is also in a strong position to promote",
+        ""
+      ],
+      [
+        "",
+        "a backdrop of increased demand, with one of the most significant factors leading to data"
+      ],
+      [
+        "relevant assets to potential investors, and showcase outputs delivered by its network of R&D",
+        ""
+      ],
+      [
+        "",
+        "breaches across digital structures globally being the lack of training of non-technical"
+      ],
+      [
+        "facilities.",
+        ""
+      ],
+      [
+        "",
+        "employees and the lack of highly skilled cybersecurity professionals. 51"
+      ],
+      [
+        "Ireland hosts approximately 30% of EU data and is ranked 7th out of 28 EU member states in",
+        ""
+      ],
+      [
+        "",
+        "The ISC2 Cybersecurity Workforce Study (2021) 52  estimates that Ireland has an annual"
+      ],
+      [
+        "the European Commission Digital Economy and Society Index (DESI) 2019.",
+        ""
+      ],
+      [
+        "",
+        "shortfall of approximately 10,000 people in cyber security roles (across the broader"
+      ],
+      [
+        "",
+        "economy). This is also explored in the Cyber Ireland Cyber Skills Report 2021.53"
+      ],
+      [
+        "Ireland is home to the highest proportion of cyber security leaders globally, these are firms",
+        ""
+      ],
+      [
+        "that achieve “significantly better results from their cyber security technology investments",
+        ""
+      ],
+      [
+        "",
+        "Vacancy analysis using LinkedIn data suggests there is a higher demand for cyber security"
+      ],
+      [
+        "than other organisations”, delivering and developing solutions at the highest standard within",
+        ""
+      ],
+      [
+        "",
+        "employees with middle to senior-level experience (typically 5+ years). Whilst this may"
+      ],
+      [
+        "industry, which showcases the current standard and skill-level of the cyber security workforce.",
+        ""
+      ],
+      [
+        "",
+        "reflect the nature of advertising through LinkedIn, it also suggests a need to further"
+      ],
+      [
+        "",
+        "develop entry-level talent to help stem the skills gap."
+      ],
+      [
+        "The cyber security sector is growing (with respect to the workforce) in Ireland by a similar",
+        ""
+      ],
+      [
+        "magnitude to international growth (at a rate of 10%+ per annum). This suggests that based",
+        ""
+      ],
+      [
+        "",
+        "Wider barriers reported by firms include uncertainty linked with COVID-19 and the UK’s"
+      ],
+      [
+        "on the current baseline estimates, Ireland’s cyber security ecosystem could support up to",
+        ""
+      ],
+      [
+        "",
+        "exit from the EU, and issues linked with accessing and securing finance."
+      ],
+      [
+        "€2.5bn in annual GVA and the employment of over 17,000 cyber security professionals in the",
+        ""
+      ],
+      [
+        "sector by 2030.",
+        ""
+      ],
+      [
+        "",
+        "The overall level of collaboration within Ireland’s cyber security sector and wider networks"
+      ],
+      [
+        "",
+        "can be increased. Both Cyber Ireland’s business survey and the GCI Index suggest that"
+      ],
+      [
+        "Ireland already has a range of services available to support firms at the start-up and scale-up",
+        ""
+      ],
+      [
+        "",
+        "there is potential for Ireland to grow its existing “partnerships, cooperative frameworks and"
+      ],
+      [
+        "level. Ireland’s unique split of domestic and foreign-owned firms also presents an opportunity",
+        ""
+      ],
+      [
+        "",
+        "information sharing networks"
+      ],
+      [
+        "for investment both directly and indirectly. First, directly, where investments in Irish cyber",
+        ""
+      ],
+      [
+        "security SMEs can fund expansion and growth in operations. Secondly, indirectly, whereby",
+        ""
+      ],
+      [
+        "",
+        "There is also more that can be done to increase awareness of cyber threats in Ireland’s"
+      ],
+      [
+        "larger international firms raise funds that may be used to fund expansion and growth in their",
+        ""
+      ],
+      [
+        "",
+        "business landscape with 61% of businesses reporting that they suffered a cybercrime"
+      ],
+      [
+        "Irish divisions.",
+        ""
+      ],
+      [
+        "",
+        "between 2017 and 2019. This is slightly more than UK businesses, of which 46% of which"
+      ],
+      [
+        "",
+        "reported a breach.54"
+      ],
+      [
+        "Ireland has an opportunity to attract FDI firms seeking to avail of EU data storage and",
+        ""
+      ],
+      [
+        "processing services. Ireland has a growing reputation as a cyber security hotspot strategically",
+        ""
+      ],
+      [
+        "placed as the primary English-speaking country in the EU, boasting an array of research",
+        ""
+      ],
+      [
+        "facilities across each of its core clusters.",
+        ""
+      ],
+      [
+        "The public sector can also play a critical role in shaping the cyber security sector as a key buyer",
+        ""
+      ],
+      [
+        "of products and services. The analysis of tenders published publicly suggests a year-on-year",
+        ""
+      ],
+      [
+        "increase in procurement activity that should be utilised as a crucial growth driver for Ireland’s",
+        ""
+      ],
+      [
+        "cyber security sector where possible.",
+        ""
+      ],
+      [
+        "The cyber-attack on the HSE in Ireland resulted in further commitments to increase public",
+        ""
+      ],
+      [
+        "spend on cyber security services. Longitudinal analysis of procurement data also suggests an",
+        ""
+      ],
+      [
+        "",
+        "51Kesselring, L. (2017). ‘Cyber Security Skills Crisis Causing Rapidly Widening Business Problem’. Available at: https://www.prweb.com/releases/2017/11/"
+      ],
+      [
+        "increase in government spend. There is an opportunity for future procurement activity to be",
+        "prweb14899778.htm"
+      ],
+      [
+        "tailored to support sector entry, scale-up, and partnerships between larger firms and SMEs.",
+        ""
+      ],
+      [
+        "",
+        "52ISC2 (2021). ‘A Resilient Cybersecurity Profession Charts the Path Forward’. Available at: https://www.isc2.org//-/media/ISC2/Research/2021/ISC2-"
+      ],
+      [
+        "There is considerable potential for wider collaboration between both the private and public",
+        "Cybersecurity-Workforce-Study-2021.ashx"
+      ],
+      [
+        "sector to protect infrastructure and businesses across the Irish economy.",
+        "53Somers, C. and Byrne, E. (2021) ‘Cyber Security Skills Report 2021’ Available at: https://cyberireland.ie/wp-content/uploads/2021/02/Cyber-Ireland-"
+      ],
+      [
+        "",
+        "Skills-Report-2021.pdf"
+      ]
+    ],
+    "accuracy": 99.99999999999991,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 34,
+    "data": [
+      [
+        "8.4 RECOMMENDATIONS",
+        "",
+        ""
+      ],
+      [
+        "There are a range of recommendations that should be considered by government, industry and academia",
+        "6",
+        "The success of cyber security services hinges upon their application across different global regions."
+      ],
+      [
+        "to take forward to help promote sustainable growth within the sector. These include:",
+        "",
+        "The composition of Ireland’s sector suggests that foreign-owned firms have been particularly"
+      ],
+      [
+        "",
+        "",
+        "successful in developing cyber security teams in Ireland. Ireland’s expertise and attractiveness as a"
+      ],
+      [
+        "Developing a talent pipeline:",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "location for setting up cyber security teams could be used to encourage further investment from"
+      ],
+      [
+        "",
+        "",
+        "external firms seeking to further develop their cyber security capability and capacity."
+      ]
+    ],
+    "accuracy": 100.0,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 34,
+    "data": [
+      [
+        "",
+        "",
+        "",
+        "successful in developing cyber security teams in Ireland. Ireland’s expertise and attractiveness as a"
+      ],
+      [
+        "Developing a talent pipeline:",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "location for setting up cyber security teams could be used to encourage further investment from"
+      ],
+      [
+        "",
+        "",
+        "",
+        "external firms seeking to further develop their cyber security capability and capacity."
+      ],
+      [
+        "1",
+        "There should be an increased emphasis on developing a pipeline of suitable talent to support",
+        "",
+        ""
+      ],
+      [
+        "",
+        "sustainable growth within the sector. This could involve engagement with industry to ensure existing",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "Promoting clusters and collaboration:"
+      ],
+      [
+        "",
+        "courses offer a curriculum that prepares students for a career within the sector, teaching them the",
+        "",
+        ""
+      ],
+      [
+        "",
+        "skills necessary to engage at an entry-level. There is also potential to promote cyber security to",
+        "",
+        ""
+      ],
+      [
+        "",
+        "students in wider STEM or IT courses by encouraging universities to offer relevant cyber security",
+        "7",
+        "Sector composition indicates that domestic firms in Ireland typically have smaller teams. These firms"
+      ],
+      [
+        "",
+        "modules to more general learning.",
+        "",
+        "are therefore likely to benefit from increased support focused on scaling up their offering. While"
+      ],
+      [
+        "",
+        "",
+        "",
+        "there are a range of services available in Ireland, direct engagement with SME firms may increase"
+      ],
+      [
+        "2",
+        "Further initiatives such as reskilling and retraining could also promote entry into the cyber security",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "awareness of services and uptake. There is also wider potential to develop support informed by"
+      ],
+      [
+        "",
+        "sector. There is a good baseline of technical talent in Ireland also, with current estimates suggesting",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "Enterprise Ireland’s European Cybersecurity Market opportunity mapping exercise56 which focuses"
+      ],
+      [
+        "",
+        "that there are c.80k professionals engaged in technological sectors in Ireland.55 There is potential",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "on promoting engagement in European markets."
+      ],
+      [
+        "",
+        "to support firms by developing transition courses or training schemes to support entry from other",
+        "",
+        ""
+      ],
+      [
+        "",
+        "industries to address skill shortages.",
+        "",
+        "Firms also report difficulty engaging with larger firms. Building on the above point smaller firms could"
+      ],
+      [
+        "",
+        "",
+        "8",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "also be paired with larger firms to drive collaboration and increase market offering. There is potential"
+      ]
+    ],
+    "accuracy": 96.5203078117753,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 35,
+    "data": [
+      [
+        "The four objectives of the organisation are outlined below and include:"
+      ],
+      [
+        "Building the Community: stronger promotion and supporting cross-industry collaboration;"
+      ],
+      [
+        "Talent and Skills: ensuring a sustainable pipeline of Cyber Security talent;"
+      ],
+      [
+        "Research and Development: enhancing collaborative R&D between industry and academia; and"
+      ],
+      [
+        "Business Development: supporting Irish SMEs and start-ups to grow and export globally from"
+      ],
+      [
+        "Ireland."
+      ]
+    ],
+    "accuracy": 100.00000000000001,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 35,
+    "data": [
+      [
+        "The objectives of this study are:",
+        ""
+      ],
+      [
+        "01",
+        "To understand the current size and make-up of the cyber security sector in Ireland and to"
+      ],
+      [
+        "",
+        "track its future development."
+      ],
+      [
+        "02",
+        "To assess the economic contribution of the cyber security sector in Ireland and its"
+      ],
+      [
+        "",
+        "importance to the economy."
+      ],
+      [
+        "03",
+        "To assess the international cyber security market opportunities for Irish start-ups and"
+      ],
+      [
+        "",
+        "SMEs and foreign direct investment opportunities for Ireland."
+      ],
+      [
+        "04",
+        "Produce recommendations to support the development and economic growth of"
+      ],
+      [
+        "",
+        "Ireland’s cyber security sector, from evidence-based assessments."
+      ]
+    ],
+    "accuracy": 93.37269399779099,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 36,
+    "data": [
+      [
+        "been identified through the use of company accounts, LinkedIn, and or direct en-gagement with site"
+      ],
+      [
+        "leads. The key stages are set out below:"
+      ],
+      [
+        "SECTOR PROFILING"
+      ],
+      [
+        "The sector profile was generated collaboratively with Cyber Ireland and includes known members of"
+      ],
+      [
+        "Cyber Ireland’s network as well as other firms identified in CRO records and identified online through both"
+      ],
+      [
+        "LinkedIn and general web searches. Search criteria include a c.600-word taxonomy."
+      ],
+      [
+        "The products and services offered within Ireland’s cyber security firms were then identified from website"
+      ],
+      [
+        "descriptions. The final descriptions were used to group firms into six broad service categories, using a"
+      ],
+      [
+        "‘best-fit’ methodology reflecting the main product and service offerings."
+      ],
+      [
+        "This taxonomy used in this study is informed by previous definitions designed in collaboration with the"
+      ],
+      [
+        "Centre for Secure Information Technology (CSIT), which were developed to reflect the areas of relative"
+      ],
+      [
+        "industrial strength on the island of Ireland. The definitions span 7 final categories and are outlined below:"
+      ]
+    ],
+    "accuracy": 99.99999999999999,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 36,
+    "data": [
+      [
+        "Managed security service provision and advisory services;"
+      ],
+      [
+        "Risk, compliance, and fraud;"
+      ],
+      [
+        "Securing applications, networks, and cloud environments;"
+      ],
+      [
+        "Operational technology, security, and connected devices;"
+      ],
+      [
+        "Threat intelligence, monitoring, detection, and analysis;"
+      ],
+      [
+        "Identification, authentication, and access control; and"
+      ],
+      [
+        "Other firms (i.e., firms that do not fit into the sector in a traditional sense but support"
+      ],
+      [
+        "employment, e.g., recruitment, internal R&D, IoT-driven security)."
+      ]
+    ],
+    "accuracy": 100.0,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 37,
+    "data": [
+      [
+        "72\nCYBER IRELAND 2022 EDITION",
+        "STATE OF THE CYBER SECURITY SECTOR IN IRELAND",
+        "73"
+      ],
+      [
+        "9.2  REFERENCES",
+        "",
+        ""
+      ],
+      [
+        "4NI (2020) ‘Microsoft Creates 85 Jobs In Belfast’. Available at: https://www.4ni.co.uk/northern-ireland-",
+        "",
+        ""
+      ],
+      [
+        "news/269754/microsoft-creates-85-jobs-in-belfast",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "Enterprise Ireland (2020). ‘In Ireland cybersecurity takes center stage - The Irish Advantage’. Available at:"
+      ],
+      [
+        "Am Cham (n.d). Ireland The Strongest Link in the Chain - Ireland's Global Cyber Security Leadership.",
+        "https://irishadvantage.us/in-ireland-cyber-security-takes-center-stage-us/",
+        ""
+      ],
+      [
+        "Available at: https://www.amcham.ie/getattachment/555c3301-643a-4a90-b05f-5bf05a966cb1/",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Enterprise Ireland (2022). ‘Start in Ireland’. Available at: https://www.enterprise-ireland.com/en/",
+        ""
+      ],
+      [
+        "AmCham-Ireland-The-Strongest-Link-in-the-Chain-Ireland-s-Global-Cyber-Security-Leadership.pdf.",
+        "",
+        ""
+      ],
+      [
+        "",
+        "startinireland/",
+        ""
+      ],
+      [
+        "aspx?ext=.pdf",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "Etenders (2022). ‘Published tenders’. Available at: https://irl.eu-supply.com/ctm/Supplier/PublicTenders"
+      ],
+      [
+        "An Rionn Fiontar, Trádála, agus Fostaíochta | Department of EnterpriseTrade and Employment (2022).",
+        "",
+        ""
+      ],
+      [
+        "‘Attracting Tech Talent to Ireland’. Available at: https://enterprise.gov.ie/en/What-We-Do/Workplace-",
+        "",
+        ""
+      ],
+      [
+        "",
+        "European Cyber Security Organisation (2021). ‘A Taxonomy for the European Cybersecurity Market’.",
+        ""
+      ],
+      [
+        "and-Skills/Skills-for-Enterprise/Attracting-Tech-Talent-to-Ireland/",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Available at: https://www.ecs-org.eu/documents/publications/605de1e3a768a.pdf",
+        ""
+      ],
+      [
+        "Business Insider (2021). ‘Big tech firms pledge more than $31 billion and 250,000 jobs to strengthen",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Go Ireland (2022). ‘Masters in Cyber Security in Ireland | MS in Cybersecurity in Ireland’. Available at:",
+        ""
+      ],
+      [
+        "cybersecurity’.  Available at: https://www.businessinsider.com/apple-amazon-google-microsoft-ibm-",
+        "",
+        ""
+      ],
+      [
+        "",
+        "https://www.goireland.in/cyber-security-course-ireland",
+        ""
+      ],
+      [
+        "pledge-31-billion-to-cybersecurity-2021-8?r=US&IR=T",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "Hurley, S., (2021). Ireland should spend '10 times more' on cyber security. Available at: https://www.rte.ie/"
+      ],
+      [
+        "Central Statistics Office (2021). ‘Business Demography 2019 - CSO - Central Statistics Office’. Available at:",
+        "",
+        ""
+      ],
+      [
+        "",
+        "news/2021/0525/1223759-hse-cyber-attack/",
+        ""
+      ],
+      [
+        "https://www.cso.ie/en/releasesandpublications/er/bd/businessdemography2019/",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "IDA Ireland (2021). ‘Why Ireland for Cyber Security’. Available at: https://www.idaireland.com/newsroom/"
+      ],
+      [
+        "Centre for Secure Information Technologies (2021). ‘Northern Ireland Cyber Security Snapshot 2021’.",
+        "",
+        ""
+      ],
+      [
+        "",
+        "publications/why-ireland-for-cyber-security",
+        ""
+      ],
+      [
+        "Available at: https://www.qub.ac.uk/ecit/CSIT/About/Filetoupload,1077295,en.pdf",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "Invest in Estonia (2021). ‘Estonia – the rise of a cybersecurity giant — Invest in Estonia’. Available at: https://"
+      ],
+      [
+        "Comparitech (2022) ‘US Cybersecurity Salary & Employment Study - which state has the best prospects?’.",
+        "",
+        ""
+      ],
+      [
+        "",
+        "investinestonia.com/estonia-the-rise-of-a-cybersecurity-giant/",
+        ""
+      ],
+      [
+        "Available at: https://www.comparitech.com/blog/vpn-privacy/cybersecurity-employment-study/",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "ISC2 (2021). ‘A Resilient Cybersecurity Profession Charts the Path Forward’. Available at: https://www.isc2."
+      ],
+      [
+        "CPO Magazine (2021) ‘1H 2021 Cybersecurity Market Sees Record Investment Activity; Cybersecurity",
+        "",
+        ""
+      ],
+      [
+        "",
+        "org//-/media/ISC2/Research/2021/ISC2-Cybersecurity-Workforce-Study-2021.ashx",
+        ""
+      ],
+      [
+        "Stocks Outperform NASDAQ and S&P’. Available at: https://www.cpomagazine.com/cyber-security/1h-",
+        "",
+        ""
+      ],
+      [
+        "2021-cybersecurity-market-sees-record-investment-activity-cybersecurity-stocks-outperform-nasdaq-",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "Kesselring, L. (2017). ‘Cyber Security Skills Crisis Causing Rapidly Widening Business Problem’. Available"
+      ],
+      [
+        "and-sp/",
+        "",
+        ""
+      ],
+      [
+        "",
+        "at: https://www.prweb.com/releases/2017/11/prweb14899778.htm",
+        ""
+      ],
+      [
+        "Cyber. (2021). ‘Microsoft to train 250k new cybersecurity workers by 2025’. Available at: https://",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Larkin, P. (2018). ‘Securing Ireland’s digital future A new and expanded national cyber security strategy’.",
+        ""
+      ],
+      [
+        "cybermagazine.com/cyber-security/microsoft-train-250k-new-cybersecurity-workers-2025",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Northern Ireland Research and Statistics Agency (2019). ‘NISRA Statistical Bulletin’. Available at: https://",
+        ""
+      ],
+      [
+        "Department for Digital, Culture, Media and Sport (2021). ‘Cyber Security Sectoral Analysis 2021’. Available",
+        "",
+        ""
+      ],
+      [
+        "",
+        "www.nisra.gov.uk/sites/nisra.gov.uk/files/publications/MYE20-Bulletin.pdf",
+        ""
+      ],
+      [
+        "at: https://www.gov.uk/government/publications/cyber-security-sectoral-analysis-2021",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Privacy Solved (2022). ‘Cybersecurity: Focus on Ireland’s National Cyber Strategy’. Available at: https://",
+        ""
+      ],
+      [
+        "Earley, K. (2020). ‘How has Irish start-up funding been impacted by Covid-19?’. Available at: https://www.",
+        "",
+        ""
+      ],
+      [
+        "",
+        "www.privacysolved.com/cybersecurity-focus-on-irelands-national-cyber-strategy/",
+        ""
+      ],
+      [
+        "siliconrepublic.com/start-ups/startup-funding-ireland-covid19-techireland",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Rialtas na hÉireann (2019).  National Cyber Security Strategy 2019-2024. Available at: https://www.",
+        ""
+      ],
+      [
+        "Enterprise Ireland (2019). ‘The European Cybersecurity Market Mapping The Opportunities And Route",
+        "",
+        ""
+      ],
+      [
+        "",
+        "skillnetireland.ie/wp-content/uploads/2020/01/National-Cyber-Security-Strategy-2019-2024.pdf",
+        ""
+      ],
+      [
+        "To Market For Irish SMES’.  Available at: https://globalambition.ie/wp-content/uploads/2019/11/The-",
+        "",
+        ""
+      ],
+      [
+        "European-Cybersecurity-Opportunities-for-Irish-SMEs_Key-Takeouts.pdf",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Ruohonen, J. (2020). ‘An Acid Test for Europeanization: Public Cyber Security Procurement in",
+        ""
+      ]
+    ],
+    "accuracy": 89.1017006464284,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 38,
+    "data": [
+      [
+        "74",
+        "CYBER IRELAND 2022 EDITION",
+        "STATE OF THE CYBER SECURITY SECTOR IN IRELAND",
+        "75"
+      ],
+      [
+        "the European Union’. Available at: https://www.semanticscholar.org/paper/An-Acid-Test-for-",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Europeanization%3A-Public-Cyber-in-Ruohonen/f4afbdca627b98bfe279d0d707bed295825736d2",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Scale Ireland (2022). ‘Promoting Irish Tech Start-ups & Scale-ups ‘. Available at: https://www.scaleireland.org/",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Somers, C. and Byrne, E. (2021) ‘Cyber Security Skills Report 2021’ Available at: https://cyberireland.ie/wp-",
+        "",
+        "",
+        ""
+      ],
+      [
+        "content/uploads/2021/02/Cyber-Ireland-Skills-Report-2021.pdf",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Statista (2021). ‘Israel cybersecurity companies 2011-2020’. Available at: https://www.statista.com/",
+        "",
+        "",
+        ""
+      ],
+      [
+        "statistics/1003442/israel-cyber-security-companies/#:~:text=This%20statistic%20shows%20the%20",
+        "",
+        "",
+        ""
+      ],
+      [
+        "number,of%20450%20companies%20in%202018",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Stryvesecure (2021) ‘How The UK and Ireland Compare When it Comes to Cybersecurity?’. Available",
+        "",
+        "",
+        ""
+      ],
+      [
+        "at: https://www.stryvesecure.com/blogs/how-the-uk-and-ireland-compare-when-it-comes-to-",
+        "",
+        "",
+        ""
+      ],
+      [
+        "cybersecurity",
+        "",
+        "",
+        ""
+      ],
+      [
+        "TechCentral (2020). Ireland has highest proportion of cyber security leaders globally. Available at: https://",
+        "",
+        "",
+        ""
+      ],
+      [
+        "www.techcentral.ie/ireland-has-highest-proportion-of-cyber-security-leaders-globally/",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Technology Ireland ICT Skillnet (2022). ‘Cybersecurity Skills Courses’. Available at: https://www.ictskillnet.",
+        "",
+        "",
+        ""
+      ],
+      [
+        "ie/cyber-security-skills/",
+        "",
+        "",
+        ""
+      ],
+      [
+        "The Cyber Research Databank. (2022). ‘USA Cyber Security Companies’. Available at: https://www.",
+        "",
+        "",
+        ""
+      ],
+      [
+        "cyberdb.co/database/usa/",
+        "",
+        "",
+        ""
+      ],
+      [
+        "The Irish Times (2021). ‘Ireland must learn lessons from Estonia on cybersecurity’. Available at:",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "accuracy": 62.787966751190346,
+    "source": "camelot_stream"
+  },
+  {
+    "page": 39,
+    "data": [
+      [
+        "76",
+        "CYBER IRELAND 2022 EDITION"
+      ]
+    ],
+    "accuracy": 100.0,
+    "source": "camelot_stream"
+  }
+]

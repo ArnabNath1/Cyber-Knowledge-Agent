@@ -1,0 +1,115 @@
+{
+  "trace_id": "20260304_132948_45705",
+  "timestamp_utc": "2026-03-04T13:29:48.457050+00:00",
+  "query": "What is the total number of cyber security jobs reported in Ireland in 2022, and where exactly is this stated in the report?",
+  "plan": [
+    "Step 1: Execute semantic_search to find the section in the report that mentions cyber security jobs in Ireland in 2022.",
+    "Step 2: Execute sql_query to find the total number of cyber security jobs reported, however since the provided tables do not contain information about cyber security jobs, we cannot execute this query on the given tables.",
+    "Step 3: Execute semantic_search to locate the exact page or section in the report where the total number of cyber security jobs in Ireland in 2022 is stated."
+  ],
+  "tools_used": [
+    "retrieve_semantic",
+    "query_structured_db"
+  ],
+  "intermediate_results": [
+    {
+      "step": "Step 1: Execute semantic_search to find the section in the report that mentions cyber security jobs in Ireland in 2022.",
+      "tool": "retrieve_semantic",
+      "output_summary": {
+        "snippet": "76 CYBER IRELAND 2022 EDITION",
+        "page": 39,
+        "score": 0.8676,
+        "total_chunks": 5
+      }
+    },
+    {
+      "step": "Step 2: Execute sql_query to find the total number of cyber security jobs reported, however since the provided tables do not contain information about cyber security jobs, we cannot execute this query on the given tables.",
+      "tool": "query_structured_db",
+      "output_summary": {
+        "rows": [
+          {
+            "result": "No data available"
+          }
+        ]
+      }
+    },
+    {
+      "step": "Step 3: Execute semantic_search to locate the exact page or section in the report where the total number of cyber security jobs in Ireland in 2022 is stated.",
+      "tool": "retrieve_semantic",
+      "output_summary": {
+        "snippet": "46 CYBER IRELAND 2022 EDITION STATE OF THE CYBER SECURITY SECTOR IN IRELAND 47\nFIGURE 5.1 NUMBER OF JOB POSTINGS (DECEMBER 2021)\nFIGURE 5.2 JOB POST EXPERIENCE LEVEL\nSource: LinkedIn recruitment data (December 2021)\nSource: LinkedIn recruitment data (December 2021) (n=658 with experience level reque",
+        "page": 24,
+        "score": 0.8649,
+        "total_chunks": 5
+      }
+    }
+  ],
+  "final_answer": {
+    "answer": "Based on the provided data, the total number of cyber security jobs reported in Ireland in 2022 is approximately 7,351 employees in the cyber security sector (page 23, Cyber Ireland State of the Sector 2022) [1]. Additionally, there are approximately 800 active job vacancies related to cyber security skills in Ireland (page 23, Cyber Ireland State of the Sector 2022) [1]. The report also estimates that Ireland has an annual shortfall of approximately 10,000 people in cyber security roles (page 23, Cyber Ireland State of the Sector 2022) [1]. \n\nIt is stated on page 23 of the report that \"approximately 7,351 employees in the cyber security sector in Ireland\" [1]. \n\nReferences:\n[1] Cyber Ireland State of the Sector 2022, page 23.",
+    "supporting_data": {
+      "step": "Step 1: Execute semantic_search to find the section in the report that mentions cyber security jobs in Ireland in 2022.",
+      "result": [
+        {
+          "content": "76 CYBER IRELAND 2022 EDITION",
+          "metadata": {
+            "page": 39,
+            "source": "Cyber Ireland State of the Sector 2022",
+            "type": "text",
+            "_id": "696a9d569c344d0c935726f107162f58",
+            "_collection_name": "cyber_ireland_report"
+          },
+          "score": 0.867586
+        },
+        {
+          "content": "STATE OF THE CYBER SECURITY SECTOR IN IRELAND 1\n2022 EDITION\nState of the Cyber Security\nSector in Ireland",
+          "metadata": {
+            "page": 1,
+            "source": "Cyber Ireland State of the Sector 2022",
+            "type": "text",
+            "_id": "c8d8f511a510467096c415f7ba90ab2a",
+            "_collection_name": "cyber_ireland_report"
+          },
+          "score": 0.844911
+        },
+        {
+          "content": "46 CYBER IRELAND 2022 EDITION STATE OF THE CYBER SECURITY SECTOR IN IRELAND 47\nFIGURE 5.1 NUMBER OF JOB POSTINGS (DECEMBER 2021)\nFIGURE 5.2 JOB POST EXPERIENCE LEVEL\nSource: LinkedIn recruitment data (December 2021)\nSource: LinkedIn recruitment data (December 2021) (n=658 with experience level requested)\nSTSOP\nFO\nREBMUN\n818\n800\n599\n600\n440\n400\n200 151\n82\n59 53\n10 6\n0\nDUBLIN DUBLIN CORK CORK LIMERICK LIMERICK GALWAY GALWAY IRELAND\n(ONSITE) (ONSITE) (ONSITE) (ONSITE)\n42.4%\n40%\n36.8%\n87%\n30%\n20.8%\n20%\n10%\n13%\n0\nINTERN / ENTRY-LEVEL ASSOCIATE MIDDLE TO SENIOR LEVEL\nSTSOP\nBOJ\nFO\n%\nExcluding recruitment firms, key advertisers Globally, the increased gap in the skills market\nidentified through LinkedIn job postings for has led several multinational firms to engage with\ncyber security related roles include EY (27 posts), education to support upskilling and reskilling in\nAmazon (26), State Street (18), BAE Systems the market. Microsoft has launched a scheme in\nApplied Intelligence (17), Acronis (16), Avanade (15), the US to train 250,000 professionals by 202528,\nZurich Insurance (13), and TikTok (13). an approach it has also taken in Northern Ireland,\nsupporting the creation of 85 new jobs.29 Google\nOur estimates suggest that approximately and IBM are also engaging with the labour market\none in every three hundred people currently to increase skills and train staff, collectively\nemployed in Ireland are engaged in cyber committing to train a quarter of a million staff.30\nsecurity services.27 In comparison to this,\nin December 2021, approximately one in This suggests that industry can engage with\nevery fifty job posts on LinkedIn are directed government and academia to increase momentum,\ntowards cyber security professionals. and reduce barriers of entry into the sector.\nThis suggests a strong demand for staff in the\nsector, with firms competing for talent, which in In Ireland, similar training programmes for cyber\nturn signals the need for further skills interventions security exist from entry-level programmes\nand supply. It is therefore crucial that Ireland (such as Future in Tech, CyberQuest, FIT Cyber\nconsiders how it can increase the supply of new Apprenticeship and Cyber Bootcamp) to industry\ntalent to meet this growth. upskilling through Cyber Skills, which aims to train\nup hundreds of professionals from industry into\nAssuming comparable growth (+10% compound cyber roles within their organisations.\nannual growth from the current baseline), the Irish\ncyber security sector could scale to the region It is therefore essential that increased engagement\nof 15,000+ cyber security professionals by 2030. with industry will be required to ensure that a\nTherefore, thousands of individuals will need to pipeline of suitably trained talent can be developed\nbe trained and recruited into the sector to meet to support international demand, to support\nthis demand. domestic markets, and to ensure that other parallel\nsectors are not displaced.\n27 Trading Economics (2022). ‘Ireland Employed Persons’ Available at: https://tradingeconomics.com/ireland/employed-persons",
+          "metadata": {
+            "page": 24,
+            "source": "Cyber Ireland State of the Sector 2022",
+            "type": "text",
+            "_id": "a5790fd5e82c4d5293b0d5329eed7beb",
+            "_collection_name": "cyber_ireland_report"
+          },
+          "score": 0.834682
+        },
+        {
+          "content": "72 CYBER IRELAND 2022 EDITION STATE OF THE CYBER SECURITY SECTOR IN IRELAND 73\n9.2 REFERENCES\n4NI (2020) ‘Microsoft Creates 85 Jobs In Belfast’. Available at: https://www.4ni.co.uk/northern-ireland-\nnews/269754/microsoft-creates-85-jobs-in-belfast\nEnterprise Ireland (2020). ‘In Ireland cybersecurity takes center stage - The Irish Advantage’. Available at\n:\nAm Cham (n.d). Ireland The Strongest Link in the Chain - Ireland's Global Cyber Security Leadership. https://irishadvantage.us/in-ireland-cyber-security-takes-center-stage-us/\nAvailable at: https://www.amcham.ie/getattachment/555c3301-643a-4a90-b05f-5bf05a966cb1/\nAmCham-Ireland-The-Strongest-Link-in-the-Chain-Ireland-s-Global-Cyber-Security-Leadership.pdf. Enterprise Ireland (2022). ‘Start in Ireland’. Available at: https://www.enterprise-ireland.com/en/\naspx?ext=.pdf startinireland/\nAn Rionn Fiontar, Trádála, agus Fostaíochta | Department of EnterpriseTrade and Employment (2022). Etenders (2022). ‘Published tenders’. Available at: https://irl.eu-supply.com/ctm/Supplier/PublicTenders\n‘Attracting Tech Talent to Ireland’. Available at: https://enterprise.gov.ie/en/What-We-Do/Workplace-\nEuropean Cyber Security Organisation (2021). ‘A Taxonomy for the European Cybersecurity Market’.\nand-Skills/Skills-for-Enterprise/Attracting-Tech-Talent-to-Ireland/\nAvailable at: https://www.ecs-org.eu/documents/publications/605de1e3a768a.pdf\nBusiness Insider (2021). ‘Big tech firms pledge more than $31 billion and 250,000 jobs to strengthen\nGo Ireland (2022). ‘Masters in Cyber Security in Ireland | MS in Cybersecurity in Ireland’. Available at:\ncybersecurity’. Available at: https://www.businessinsider.com/apple-amazon-google-microsoft-ibm-\nhttps://www.goireland.in/cyber-security-course-ireland\npledge-31-billion-to-cybersecurity-2021-8?r=US&IR=T\nHurley, S., (2021). Ireland should spend '10 times more' on cyber security. Available at: https://www.rte.ie/\nCentral Statistics Office (2021). ‘Business Demography 2019 - CSO - Central Statistics Office’. Available at:\nnews/2021/0525/1223759-hse-cyber-attack/\nhttps://www.cso.ie/en/releasesandpublications/er/bd/businessdemography2019/\nIDA Ireland (2021). ‘Why Ireland for Cyber Security’. Available at: https://www.idaireland.com/newsroom/\nCentre for Secure Information Technologies (2021). ‘Northern Ireland Cyber Security Snapshot 2021’.\npublications/why-ireland-for-cyber-security\nAvailable at: https://www.qub.ac.uk/ecit/CSIT/About/Filetoupload,1077295,en.pdf\nInvest in Estonia (2021). ‘Estonia – the rise of a cybersecurity giant — Invest in Estonia’. Available at: https://\nComparitech (2022) ‘US Cybersecurity Salary & Employment Study - which state has the best prospects?’.\ninvestinestonia.com/estonia-the-rise-of-a-cybersecurity-giant/\nAvailable at: https://www.comparitech.com/blog/vpn-privacy/cybersecurity-employment-study/\nISC2 (2021). ‘A Resilient Cybersecurity Profession Charts the Path Forward’. Available at: https://www.isc2.\nCPO Magazine (2021) ‘1H 2021 Cybersecurity Market Sees Record Investment Activity; Cybersecurity\norg//-/media/ISC2/Research/2021/ISC2-Cybersecurity-Workforce-Study-2021.ashx",
+          "metadata": {
+            "page": 37,
+            "source": "Cyber Ireland State of the Sector 2022",
+            "type": "text",
+            "_id": "407060fb867044bb8feca9e0902ad5f9",
+            "_collection_name": "cyber_ireland_report"
+          },
+          "score": 0.823661
+        },
+        {
+          "content": "4444 CCYYBBEERR IIRREELLAANNDD 22002222 EEDDIITTIIOONN STATE OF THE CYBER SECURITY SECTOR IN IRELAND 45\n05 5.2 DEMAND FOR CYBER SECURITY\nLabour Market Overview As set out above, we estimate there are There are a wide range of studies exploring the\napproximately 7,351 employees in the cyber shortfall in cyber security talent, against a backdrop\nsecurity sector in Ireland. This is closely aligned of increased demand. Indeed, one of the most\nto the National Cyber Security Strategy, which significant factors leading to data breaches across\nestimated approximately 6,500 employees in digital structures globally is the lack of training of\n2019/20. non-technical employees and the lack of highly\n5.1\nskilled cybersecurity professionals.24\nINTRODUCTION\nWhilst this study is a baseline, this suggests that the\ncyber security sector is growing (with respect to The ISC2 Cybersecurity Workforce Study (2021)25\nThis section explores Ireland’s cyber security labour the workforce) in Ireland by a similar magnitude to estimates that Ireland has an annual shortfall of\nmarket in relation to the size of the workforce, and other countries. We would estimate this growth in approximately 10,000 people in cyber security\ndemand for talent. It also explores the current the region of c. 10% per annum. This is reserved in roles (across the broader economy). This is also\ndemand for cyber security skills both in Ireland and comparison to growth ambitions among surveyed explored in the Cyber Ireland Cyber Security\nglobally, and the potential opportunities that this firms, with 83% of firms surveyed (n=76) predicting Skills Report 2021.26\ncan generate. growth, half of all firms expecting to grow at a rate\nof 25% or higher over the next 12 months.\nJOB VACANCIES ANALYSIS\nOne proxy for understanding employer demand for cyber security talent is to undertake job vacancy\nanalysis i.e., identify and measure the number of employer job posts for relevant roles in Ireland.\nIn December 2021, the LinkedIn platform had approximately 800 active job vacancies related to cyber\nsecurity skills in Ireland (as shown in Figure 5.1). Please note this only tracks job vacancies posted or\nidentified on LinkedIn, and may therefore underestimate wider demand for cyber security roles across\nIreland posted on alternative platforms or job boards.\nThe research team undertook an initial analysis of these job vacancies where appropriate. This includes\na review of location and experience. Overall, this suggests that cyber security roles are typically\nconcentrated in Dublin and Cork; however, the rise of remote working means there is more opportunity\nacross the entire island.\nFurther, the vacancy analysis (Figure 5.2) suggests there is a higher demand for cyber security employees with\nmiddle to senior-level experience (typically 5+ years). Whilst this may reflect the nature of advertising through\nLinkedIn, it suggests a need to further develop domestic entry-level talent to help stem the skills gap.\n24 Kesselring, L. (2017). ‘Cyber Security Skills Crisis Causing Rapidly Widening Business Problem’. Available at: https://www.prweb.com/\nreleases/2017/11/prweb14899778.htm",
+          "metadata": {
+            "page": 23,
+            "source": "Cyber Ireland State of the Sector 2022",
+            "type": "text",
+            "_id": "6a928eeb43ec4f22a49b88f8b5ebc48b",
+            "_collection_name": "cyber_ireland_report"
+          },
+          "score": 0.818571
+        }
+      ]
+    },
+    "calculations": []
+  },
+  "performance": {
+    "duration_seconds": 10.53,
+    "total_steps": 3
+  }
+}

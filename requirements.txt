@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+pdfplumber
+camelot-py
+sqlalchemy
+psycopg2-binary
+qdrant-client
+langchain
+langgraph
+langchain-groq
+langchain-qdrant
+langchain-text-splitters
+langchain-community
+langchain-core
+pydantic
+python-dotenv
+python-multipart

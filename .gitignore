@@ -1,0 +1,23 @@
+# Env
+.env
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Project specific
+logs/
+!logs/test_run_*.json
+!logs/api.log
+data/qdrant_db/
+data/raw/
+!traces/
+
+# OS
+.DS_Store
+Thumbs.db
